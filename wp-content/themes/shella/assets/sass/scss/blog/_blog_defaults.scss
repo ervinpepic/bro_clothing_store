@@ -1,0 +1,81 @@
+/*  --------------------
+	Blog default styles
+--------------------  */
+.blog{
+	.post{
+		text-align: center;
+	}
+	.post-content{
+		font-size: 15px;
+		line-height: 23px;
+		p{
+			&:empty{
+				margin-bottom: 1.25em;
+			}
+		}
+	}
+	.post-inner{
+		@include clearfix();
+		.post-categories{
+			a{
+				font-style: italic;
+				display: inline-block;
+				@include transition(none);
+				text-transform: uppercase;
+				margin-bottom: 5px;
+				&:not(:last-child){
+					&:after{
+						content: ',';
+						display: inline-block;
+					}
+				}
+			}
+		}
+		.post-title{
+			margin-bottom: 12px;
+			word-break: break-word;
+			&:not(:first-child){
+				margin-top: 10px;
+			}
+		}
+		.post-image{
+			font-size: 0px;
+			line-height: 0px;
+		}
+		.post-content{
+			overflow: hidden;
+			margin-top: 22px;
+		}
+	}
+}
+.blog-readmore-wrap{
+	display: block;
+	margin-top: 20px;
+}
+.post{
+	padding-bottom: 45px;
+}
+
+
+/*  --------------------
+	Blog default media styles
+--------------------  */
+@media 
+	screen and (min-width: 1367px), /*Disable this styles for iPad Pro 1024-1366*/
+	screen and (min-width: 1200px) and (any-hover: hover), /*Check, is device a desktop (Not working on IE & FireFox)*/
+	screen and (min-width: 1200px) and (min--moz-device-pixel-ratio:0), /*Check, is device a desktop with firefox*/
+	screen and (min-width: 1200px) and (-ms-high-contrast: none), /*Check, is device a desktop with IE 10 or above*/
+	screen and (min-width: 1200px) and (-ms-high-contrast: active) /*Check, is device a desktop with IE 10 or above*/
+{
+	.blog{
+		.post-inner{
+			.post-categories{
+				a{
+					&:hover{
+						text-decoration: underline;
+					}
+				}
+			}
+		}
+	}
+}

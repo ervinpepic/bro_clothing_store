@@ -1,0 +1,13 @@
+/*  --------------------
+	Instagramm feed extra styles
+--------------------  */
+#sb_instagram{
+	margin-bottom: -1px !important;
+}
+@media screen and (max-width: 767px){
+	.sbi_disable_mobile{
+		.sbi_item{
+			width: 33.33% !important;
+		}
+	}
+}

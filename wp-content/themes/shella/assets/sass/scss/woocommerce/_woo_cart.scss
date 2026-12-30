@@ -1,0 +1,371 @@
+/*  --------------------
+	Woo cart styles
+--------------------  */
+.woocommerce-cart{
+	.woocommerce-cart-form{
+		@include flex(row, wrap, space-between, flex-start);
+		> .shop_table{
+			margin-right: 30px;
+			margin-bottom: 0;
+			width: calc(100% - 300px);
+			.product-thumbnail{
+				width: 150px;
+			}
+			.product-quantity{
+				width: 120px;
+			}
+			.product-remove{
+				width: 20px;
+			}
+			.amount{
+				font-size: 17px;
+			}
+			.product-subtotal{
+				padding-right: 0;
+				text-align: right;
+			}
+			th, td{
+				text-align: left;
+				border: 0;
+			}
+			th{
+				font-weight: 400;
+				text-transform: uppercase;
+				padding: 0 10px 15px 10px;
+			}
+			td{
+				padding: 20px 10px;
+			}
+			tr{
+				&.cart_item{
+					td{
+						&.product-remove{
+							padding-left: 0;
+							.remove{
+								font-size: 0px;
+								&:before{
+									content: '\ea88';
+									font-family: 'cwsicon';
+									display: inline-block;
+									font-size: 21px;
+								}
+							}
+						}
+						&.product-thumbnail{
+							line-height: 0px;
+							max-width: 150px;
+							a{
+								display: inline-block;
+								line-height: inherit;
+								img{
+									width: 150px;
+								}
+							}
+						}
+						&.product-name{
+							text-align: left;
+						}
+						&.product-price{
+							
+						}
+						&.product-quantity{
+
+						}
+					}
+				}
+			}
+		}
+		.cws_coupon{
+			width: calc(100% - 300px);
+			padding-top: 20px;
+			@include flex(row, nowrap, space-between, center);
+			.coupon{
+				@include inline-flex(normal, center);
+				label{
+					display: none;
+				}
+				button{
+					margin-left: 15px;
+					@include flex-shrink(0);
+				}
+			}
+		}
+		.cart_totals{
+			width: 270px;
+			background-color: #f2f2f2;
+			border: 1px solid #e5e5e5;
+			padding: 20px;
+			h2{
+				font-size: 15px;
+				line-height: 21px;
+				text-transform: uppercase;
+			}
+			.shop_table{
+				display: block;
+				.woocommerce-info, 
+				.woocommerce-error, 
+				.woocommerce-message{
+					line-height: 18px;
+					padding: 15px;
+					color: #858585;
+					border-color: #858585;
+				}
+				tbody{
+					@include flex(row, wrap, space-between, flex-start);
+					.shipping{
+						width: 100%;
+						@include order(0);
+						margin-bottom: 20px;
+						p{
+							margin: 0;
+						}
+						ul{
+							margin: 0;
+							li{
+								padding: 0;
+								&:before{
+									display: none;
+								}
+							}
+						}
+						.shipping-calculator-button{
+							margin-top: 10px;
+							display: inline-block;
+							text-decoration: underline;
+						}
+						.shipping-calculator-form{
+							margin-top: 15px;
+							.form-row{
+								margin-bottom: 10px;
+							}
+						}
+					}
+					.cart-subtotal{
+						@include order(1);
+					}
+					.order-total{
+						margin-top: 10px;
+						@include order(2);
+					}
+					.order-total,
+					.cart-subtotal{
+						@include flex(row, nowrap, space-between, center);
+						width: 100%;
+						th{
+							font-size: 15px;
+							line-height: 21px;
+						}
+						.amount{
+							font-size: 24px;
+							line-height: 31px;
+						}
+					}
+				}
+				tr{
+					display: block;
+					&:hover{
+						background-color: transparent;
+					}
+					th{
+						font-weight: 400;
+						margin-bottom: 5px;
+						text-transform: uppercase;
+					}
+					th, td{
+						text-align: left;
+						padding: 0;
+						display: block;
+					}
+				}
+			}
+			.wc-proceed-to-checkout{
+				.button{
+					padding: 0 16px;
+					text-align: center;
+					width: 100%;
+					color: #fff;
+				}
+				.wcppec-checkout-buttons{
+					margin-bottom: 0;
+					.wcppec-checkout-buttons__button{
+						padding: 0;
+						line-height: 0px;
+					}
+				}
+			}
+		}
+		.cart-collaterals{
+			width: 100%;
+			margin-top: 50px;
+			h2{
+				font-size: 24px;
+				line-height: 31px;
+			}
+		}
+	}
+}
+
+/*  --------------------
+	Woo cart media styles
+--------------------  */
+
+@media 
+	screen and (min-width: 1367px), /*Disable this styles for iPad Pro 1024-1366*/
+	screen and (min-width: 1200px) and (any-hover: hover), /*Check, is device a desktop (Not working on IE & FireFox)*/
+	screen and (min-width: 1200px) and (min--moz-device-pixel-ratio:0), /*Check, is device a desktop with firefox*/
+	screen and (min-width: 1200px) and (-ms-high-contrast: none), /*Check, is device a desktop with IE 10 or above*/
+	screen and (min-width: 1200px) and (-ms-high-contrast: active) /*Check, is device a desktop with IE 10 or above*/
+{
+	.woocommerce-cart{
+		.woocommerce-cart-form{
+			.cart_totals{
+				.wc-proceed-to-checkout{
+					.button{
+						&:hover{
+							background-color: #fff;
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 991px){
+	.woocommerce-cart{
+		.woocommerce-cart-form{
+			.cws_coupon{
+				width: 100%;
+				@include order(2);
+			}
+			> .shop_table{
+				width: 100%;
+				margin-right: 0;
+				@include order(1);
+			}
+			.cart_totals{
+				margin: 50px auto 0;
+				@include order(3);
+			}
+			.cart-collaterals{
+				text-align: center;
+				margin-left: auto;
+				margin-right: auto;
+				@include order(4);
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 767px){
+	.woocommerce-cart{
+		.woocommerce-cart-form{
+			> .shop_table{
+				> thead{
+					display: none;
+				}
+				tbody{
+					@include flex(row, wrap, center, flex-start);
+				}
+				tr{
+					width: 100%;
+					border-bottom: 0;
+					margin-bottom: 30px;
+					position: relative;
+					display: inline-block;
+					&:nth-child(odd){
+						td{
+							padding-left: 0;
+							padding-right: 0;
+						}
+					}
+					&:nth-child(even){
+						td{
+							padding-right: 0;
+							padding-left: 0;
+						}
+					}
+					&.cart_item{
+						td.product-thumbnail{
+							max-width: 125px;
+							margin: 0 auto;
+							a{
+								img{
+									width: 100%;
+								}
+							}
+						}
+					}
+				}
+				td{
+					padding: 5px 10px;
+					display: block;
+				}
+				.product-remove{
+					position: absolute;
+					left: 0;
+					top: 0;
+				}
+				.product-subtotal,
+				.product-price,
+				.product-quantity{
+					float: left;
+				}
+				.product-price{
+					text-align: right;
+				}
+				.product-subtotal{
+					text-align: left;
+					font-weight: 700;
+				}	
+				.product-subtotal,
+				.product-price{
+					width: calc(50% - 35px);
+					line-height: 28px;
+				}
+				td,
+				.product-thumbnail,
+				.product-quantity{
+					width: 100%;
+				}
+				.product-quantity{
+					width: 50px;
+					margin: 0 10px;
+					input{
+						text-align: center;
+						padding: 6px 8px;
+					}
+				}
+				td,
+				tr.cart_item td.product-name{
+					text-align: center;
+				}
+				dl.variation{
+					display: block;
+					max-width: 125px;
+					margin: 0 auto;
+					dd{
+						text-align: left;
+					}
+				}
+			}
+			.cws_coupon{
+				@include flex-wrap(wrap);
+				.coupon{
+					width: 100%;
+					.button{
+						padding: 0 30px;
+					}
+				}
+				> .button{
+					margin-top: 10px;
+					width: 100%;
+				}
+			}
+			.cart_totals{
+				width: 100%;
+				max-width: 330px;
+			}
+		}
+	}
+}

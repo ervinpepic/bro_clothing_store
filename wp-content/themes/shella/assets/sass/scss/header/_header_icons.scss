@@ -1,0 +1,167 @@
+/*  -------------------
+	Header icons styles
+-------------------  */
+.header_icons{
+	position: relative;
+	@include flex-shrink(0);
+	> *{
+		position: relative;
+		display: inline-block;
+		@include transition(color .2s ease);
+		&:not(:first-child){
+			margin-left: 13px;
+		}
+		&:hover{
+			.hidden_title{
+				top: calc(100% + 7px);
+				@include transform(translateX(-50%) scale(1));
+			}
+		}
+		.hidden_title{
+			position: absolute;
+			top: 50%;
+			left: 50%;
+			@include transform(translateX(-50%) scale(0));
+			background-color: #141414;
+			color: #fff;
+			padding: 1px 4px 1px 2px;
+			font-size: 11px;
+			line-height: 13px;
+			white-space: nowrap;
+			font-style: italic;
+			@include transition(all .12s cubic-bezier(.49,.11,.53,1.31));
+			z-index: 1;
+			&:empty{
+				display: none;
+			}
+			&:before{
+				content: '';
+				width: 0;
+				height: 0;
+				position: absolute;
+				left: 50%;
+				@include transform(translateX(-50%));
+				bottom: 100%;
+				border-style: solid;
+				border-width: 0 4px 4px 4px;
+				border-color: transparent transparent #141414 transparent;
+			}
+		}
+	}
+	*:before{
+		font-size: 20px;
+	}
+	.cws_my_account{
+		position: relative;
+		top: 2px;
+		&:before{
+			content: '\eaac';
+			font-family: 'cwsicon';
+			position: relative;
+		}
+	}
+	.wishlist_products_counter_number{
+		position: absolute;
+		top: -4px;
+		right: -9px;
+	}
+	.cws_compare_trigger{
+		position: relative;
+		cursor: pointer;
+		&.unactive{
+			pointer-events: none;
+		}
+		&.loading{
+			cursor: wait;
+			&:not(:empty){
+				padding-left: 23.6px;
+				.cws_icon_preloader{
+					display: inline-block;
+					&:after{
+						left: 0;
+						top: 1px;
+					}
+				}
+			}
+			&:before{
+				display: none;
+			}
+		}
+		&:before{
+			content: '\ea0a';
+			font-family: 'cwsicon';
+			position: relative;
+			top: 2px;
+		}
+		.cws_compare_count{
+			vertical-align: super;
+			position: relative;
+			top: -3px;
+			right: 0;
+		}
+		+ .mini-cart{
+			margin-left: 2px;
+		}
+	}
+	.mini-cart{
+		.woo_mini-count{
+			&:before{
+				content: '\ea50';
+				font-family: 'cwsicon';
+				position: relative;
+				top: 3px;
+				margin-right: 5px;
+			}
+		}
+	}
+	.search-trigger{
+		display: inline-block;
+		top: -2px;
+	}
+	.custom_sidebar_trigger,
+	.custom_url{
+		top: 3px;
+		i{
+			display: inline-block;
+		}
+	}
+}
+
+/*  -------------------
+	Header icons media styles
+-------------------  */
+@media screen and (max-width: 767px){
+	.header_icons{
+		.mini-cart{
+			.woo_mini-count{
+				> span{
+					font-size: 0px;
+					line-height: 0px;
+					position: absolute;
+					right: 0;
+					top: 0;
+					span{
+						font-size: 13px;
+						line-height: 17px;
+						position: absolute;
+						top: -3px;
+						right: -7px;
+					}
+				}
+			}
+		}
+		.wpml-ls{
+			display: none;
+		}
+	}
+}
+
+@media screen and (max-width: 340px){
+	.header_icons{
+		> *{
+			&:not(:first-child){
+				margin-left: 10px;
+			}
+		}
+	}
+}

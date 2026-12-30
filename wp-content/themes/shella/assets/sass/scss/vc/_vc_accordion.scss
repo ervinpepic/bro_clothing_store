@@ -1,0 +1,96 @@
+/*  --------------------
+	VC Accordion styles
+--------------------  */
+body.wpb-js-composer{
+	.vc_tta.vc_general{
+		.vc_tta-panel-body{
+			padding: 10px 0 30px;
+			font-size: 15px;
+			line-height: 23px;	
+		}
+		.vc_tta-panel{
+			border-top: 1px solid #e5e5e5;
+		}
+		.vc_tta-panel-title{
+			&.vc_tta-controls-icon-position-right{
+				> a{
+					padding: 10px 30px 10px 0 !important;
+				}
+			}
+			&.vc_tta-controls-icon-position-left{
+				> a{
+					padding: 10px 0 10px 30px !important;
+				}
+			}
+		}
+		&.vc_tta-controls-align-center{
+			.vc_tta-panel-title{
+				> a{
+					padding: 10px 30px !important;
+				}
+			}
+		}
+	}
+	.vc_tta.vc_tta-accordion{
+		.vc_tta-controls-icon-position-left{
+			.vc_tta-controls-icon{
+				left: 0;
+			}
+			.vc_tta-controls-icon-position-left.vc_tta-panel-title{
+				> a{
+					padding-left: 26px;
+				}
+			}
+		}
+		.vc_tta-controls-icon-position-right{
+			.vc_tta-controls-icon{
+				right: 0;
+			}
+			.vc_tta-controls-icon-position-right.vc_tta-panel-title{
+				> a{
+					padding-right: 26px;
+				}
+			}
+		}
+	}
+	.vc_tta-title-text{
+		font-size: 15px;
+		line-height: 21px;
+	}
+	.cws_footer_template{
+		.vc_tta-container{
+			margin-bottom: 0 !important;
+		}
+		.vc_tta-panel{
+		    margin: 0 -15px;
+		    padding: 0 15px;
+		}
+		.vc_tta{
+			&.vc_general{
+				.vc_tta-panel-body{
+					padding-bottom: 20px;
+				}
+			}
+			.vc_tta-controls-icon{
+				width: 8px;
+				height: 8px;
+				&:before{
+					border-width: 1px 0 0 0;
+				}
+				&:after{
+					border-width: 0 0 0 1px;
+				}
+			}
+		}
+	}
+}
+.cws_black_accordion{
+	&.vc_tta.vc_general .vc_tta-panel,
+	.vc_tta-controls-icon:before,
+	.vc_tta-controls-icon:after{
+		border-color: #fff !important;
+	}
+	.vc_tta-title-text{
+		color: #fff !important;
+	}
+}

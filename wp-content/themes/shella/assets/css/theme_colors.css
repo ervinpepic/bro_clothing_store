@@ -1,0 +1,265 @@
+/*========================================================
+====================== PRIMARY COLOR =====================
+========================================================*/
+h1,.h1, h2,.h2, h3,.h3, h4,.h4, h5,.h5, h6,.h6, a, blockquote, label,
+button, .button, a.showcoupon, .next.page-numbers, .prev.page-numbers, input, textarea, caption, .woocommerce .button,
+.cws-widget .price_slider_wrapper .price_slider_amount .button,
+.cws-widget .search-form .label:after,
+.cws-widget .menu .menu-item.active > a,
+.cws-widget.cws-recent-posts a,
+.shop_top_info_wrapper .gridlist-toggle a.active,
+ul.products li.product .price,
+.star-rating::before, .star-rating span,
+.woocommerce-pagination ul.page-numbers li a,
+.product_list_widget li a .product-title,
+.product_list_widget li .amount,
+.widget_shopping_cart_content .woocommerce-mini-cart__total .amount,
+.cws-widget .price_slider_wrapper .price_slider_amount .price_label span,
+.widget_shopping_cart_content .woocommerce-mini-cart__total strong,
+.woocommerce div.product div.images .woocommerce-product-gallery__trigger:before,
+.woocommerce.single .content-area .product .summary .price,
+.woocommerce.single .content-area .product .summary .stock,
+.cws_woo_modal_content .type-product .summary .price,
+.cws_woo_modal_content .type-product .summary .stock,
+.variations_form .variations .cws_variables_wrapper li.active,
+.woocommerce-tabs .tabs li.active a,
+.woocommerce-tabs .woocommerce-Tabs-panel .shop_attributes td,
+.woocommerce-tabs .woocommerce-Tabs-panel #review_form_wrapper .comment-reply-title,
+.woocommerce-product-gallery .flex-control-nav .slick-arrow:before,
+.header_icons .woo_mini_cart .woo_items_count,
+.header_icons .woo_mini_cart .total,
+.widget_shopping_cart_content .product_list_widget .mini_cart_item .cart-item-title,
+.woocommerce-cart .woocommerce-cart-form .shop_table .amount,
+.tinv-wishlist .product-price .amount,
+.cart_totals .shop_table tr th,
+.cws_compare_table tr.compare_products .price,
+legend,
+.table-size-guide td,
+.woocommerce-checkout-review-order-table,
+.cws_newsletter_form_wrapper .cws_newsletter_form .newsletter_icon,
+.cws_filter_products .cws_filter_products_wrapper .cws_filter_product.active,
+.cws-widget .custom-widget-info i,
+.cws_carousel:hover .slick-arrow,
+.search-form .label .search-field,
+.cws-widget ul li.chosen a,
+.cws_add_to_compare:before,
+.cws_presentation_module .presentation_triggers .presentation_trigger.active,
+.post-meta-wrapper .post-author span,
+strong
+{ color: @@primary; }
+
+.wpforms-container.white .wpforms-submit-container .wpforms-submit:hover
+{ color: @@primary !important; }
+
+/* All browsers except Edge */
+@supports not (-ms-ime-align:auto) {
+	.search-form .label .search-field::placeholder
+	{ color: @@primary; }
+}
+
+ul li:before,
+input[type="button"], input[type="submit"],
+.button.reversed,
+.body-overlay,
+.woocommerce .button.added, .woocommerce .button.loading,
+.cws-widget .price_slider_wrapper .price_slider .ui-slider-range,
+.cws-widget .price_slider_wrapper .price_slider .ui-slider-handle,
+.woocommerce.single .content-area .product .summary .cart .button,
+.cws_woo_modal_content .type-product .summary .cart .button,
+.cws_woo_modal_content .type-product .summary .cart .button.added,
+.cws_woo_modal_content .type-product .summary .cart .button.loading,
+.woocommerce-cart .woocommerce-cart-form .cart_totals .wc-proceed-to-checkout .button,
+.cws_woo_modal_content .button.loading,
+.cws_woo_modal_content .button.added,
+.table-size-guide th,
+form.woocommerce-checkout .woocommerce-checkout-review-order #place_order,
+.cws-cookies-notification,
+.cws_add_to_compare:after
+{ background-color: @@primary; }
+
+.cws_newsletter_form_wrapper .wpforms-container .wpforms-submit-container .wpforms-submit,
+.wpforms-container .wpforms-submit-container .wpforms-submit:hover
+{ background-color: @@primary !important; }
+
+blockquote,
+input[type="button"], input[type="submit"], button, .button, a.showcoupon, .next.page-numbers, .prev.page-numbers,
+.woocommerce .button.added, .woocommerce .button.loading,
+.cws-widget .price_slider_wrapper .price_slider_amount .button,
+input:focus, textarea:focus,
+.sidebar_trigger,
+.woocommerce.single .content-area .woocommerce-product-gallery .flex-control-nav li img.flex-active,
+.woocommerce.single .content-area .product .summary .cart .button,
+.cws_woo_modal_content .type-product .summary .cart .button,
+.cws_woo_modal_content .type-product .summary .cart .button.added,
+.cws_woo_modal_content .type-product .summary .cart .button.loading,
+.variations_form .variations .cws_variables_wrapper li.active:before,
+.cws_woo_modal .woocommerce-product-gallery .flex-control-nav img.slick-current,
+.cws_textmodule.border_on_hover:before,
+.cws-widget ul li.chosen a,
+.cws-widget ul li.chosen:after
+{ border-color: @@primary; }
+
+.wpforms-container input:focus,
+.wpforms-container .wpforms-submit-container .wpforms-submit
+{ border-color: @@primary !important; }
+
+/*========================================================
+===================== SECONDARY COLOR ====================
+========================================================*/
+.top_bar_notice .close-btn:before,
+.post-nav-link a,
+.blog .post-inner .post-categories a,
+aside a,
+.bread-crumbs *,
+.woocommerce-breadcrumb *,
+.shop_top_info_wrapper .gridlist-toggle a,
+.woocommerce-pagination ul.page-numbers li .current,
+.product_list_widget li del .amount,
+.cws-widget .star-rating:before, .cws-widget .star-rating span,
+.widget_shopping_cart_content .product_list_widget .mini_cart_item .remove,
+.woocommerce.single .content-area .product .summary .product_meta .posted_in a, 
+.woocommerce.single .content-area .product .summary .product_meta .tagged_as a,
+.woocommerce.single .content-area .product .summary .stock,
+.cws_woo_modal_content .type-product .summary .product_meta .posted_in a, 
+.cws_woo_modal_content .type-product .summary .product_meta .tagged_as a,
+.cws_woo_modal_content .type-product .summary .stock,
+.variations_form .variations td label,
+.variations_form .variations .reset_variations,
+.price del,
+.woocommerce-tabs .tabs li a,
+.woocommerce-product-gallery .flex-control-nav .slick-arrow.slick-disabled:before,
+.site-header .woo_mini_cart ul li .remove,
+.tinv-wishlist .product-price del .amount,
+.cws_compare_table tr td h4,
+.cws_compare_table tr.compare_meta a,
+.cws-cookies-notification .buttons a.privacy,
+.cws_newsletter_form_wrapper .control-row label,
+.cws_footer_template a,
+.site-footer a,
+.comment-body .comment-buttons a
+{ color: @@secondary; }
+
+/* All browsers except Edge */
+@supports not (-ms-ime-align:auto) {
+	input::placeholder, textarea::placeholder
+	{ color: @@secondary; }
+}
+
+.woocommerce .button.single_add_to_cart_button.wc-variation-is-unavailable,
+.woocommerce .button.single_add_to_cart_button.wc-variation-selection-needed,
+.cws_woo_modal_content .type-product .summary .cart .button.wc-variation-selection-needed,
+.cws_woo_modal_content .type-product .summary .cart .button.wc-variation-is-unavailable,
+.disabled-add-wishlist
+{ color: @@secondary !important; }
+
+.woocommerce .button.single_add_to_cart_button.wc-variation-is-unavailable, 
+.woocommerce .button.single_add_to_cart_button.wc-variation-selection-needed,
+.cws_woo_modal_content .type-product .summary .cart .button.wc-variation-selection-needed,
+.cws_woo_modal_content .type-product .summary .cart .button.wc-variation-is-unavailable,
+.disabled-add-wishlist
+{ border-color: @@secondary !important; }
+
+.cws_icon_preloader:after
+{ border-color: @@secondary; }
+
+.cws_icon_preloader:after
+{ border-color: @@secondary transparent @@secondary transparent; }
+
+/*========================================================
+===================== BACKGROUND COLOR ====================
+========================================================*/
+.toggle-content .hidden,
+.site-content,
+.cws_rev_slider,
+.before_footer_shortcode
+{ background-color: @@background; }
+
+/*========================================================
+==================== ONLY DESKTOP COLORS =================
+========================================================*/
+@media 
+	screen and (min-width: 1367px),
+	screen and (min-width: 1200px) and (any-hover: hover),
+	screen and (min-width: 1200px) and (min--moz-device-pixel-ratio:0),
+	screen and (min-width: 1200px) and (-ms-high-contrast: none),
+	screen and (min-width: 1200px) and (-ms-high-contrast: active)
+{
+
+/*==================== PRIMARY COLOR ===================*/
+input[type="button"]:hover, input[type="submit"]:hover,
+.post-nav-link a:hover,
+.blog .post-inner .post-categories a:hover,
+.menu-main-container > ul .sub-menu li a:hover,
+.menu-main-container > ul .sub-menu li a.active,
+aside a:hover,
+.bread-crumbs a:hover,
+.woocommerce-breadcrumb a:hover,
+.woocommerce-pagination ul.page-numbers li a:hover,
+.cws-widget .woocommerce-product-search button:hover,
+.woocommerce.single .content-area .product .summary .product_meta .posted_in a:hover,
+.woocommerce.single .content-area .product .summary .product_meta .tagged_as a:hover,
+.woocommerce.single .content-area .product .summary .cart .button:hover,
+.woocommerce.single .content-area .site-main > .type-product .summary .cart .button:not(.added):not(.loading):hover,
+.cws_woo_modal_content .type-product .summary .product_meta .posted_in a:hover,
+.cws_woo_modal_content .type-product .summary .product_meta .tagged_as a:hover,
+.cws_woo_modal_content .type-product .summary .cart .button:not(.added):not(.loading):hover,
+.woocommerce-tabs .tabs li:hover a,
+.widget_shopping_cart_content .product_list_widget .mini_cart_item .remove:hover,
+.site-header .woo_mini_cart ul li .remove:hover,
+.woo_mini_cart .cart-item-title:hover,
+.woocommerce-cart .woocommerce-cart-form .cart_totals .wc-proceed-to-checkout .button:hover,
+.cws_compare_table tr.compare_meta a:hover,
+.cws_compare_table tr.compare_products .cws_remove_compare_product:hover,
+form.woocommerce-checkout .woocommerce-checkout-review-order #place_order:hover,
+.cws_custom_carousel .slick-arrow:hover,
+.button.reversed:hover,
+.cws_filter_products .cws_filter_products_wrapper .cws_filter_product:hover,
+.cws_footer_template a:hover,
+.site-footer a:hover,
+.cws_presentation_module .presentation_triggers .presentation_trigger:hover,
+.cws_woo_modal .cws_woo_modal_content .woocommerce-product-gallery .quick-view-gallery .slick-arrow:hover,
+.comment-body .comment-buttons a:hover
+{ color: @@primary; }
+
+.cws_newsletter_form_wrapper .wpforms-container .wpforms-submit-container .wpforms-submit:hover,
+.widget_shopping_cart_content .product_list_widget .mini_cart_item a:hover
+{ color: @@primary !important; }
+
+button:hover, .button:hover, a.showcoupon:hover, .next.page-numbers:hover, .prev.page-numbers:hover,
+.cws-widget .price_slider_wrapper .price_slider_amount .button:hover,
+ul.products li.product .woocommerce-loop-product__link .cws_loop_image_buttons span:hover,
+.woocommerce .button:hover,
+.woocommerce.single .content-area .site-main > .type-product .summary .tinv-wraper > a:hover, 
+.cws_woo_modal_content .type-product .summary .tinv-wraper > a:hover,
+button.cws_add_to_compare.active
+{ background-color: @@primary; }
+
+.post-meta .post-categories > *:not(span):hover, .post-meta .post-tags > *:not(span):hover,
+input:hover, textarea:hover,
+.woocommerce .button:hover,
+.cws-widget .tagcloud a:hover,
+.woocommerce.single .content-area .site-main > .type-product .summary .tinv-wraper > a:hover, 
+.cws_woo_modal_content .type-product .summary .tinv-wraper > a:hover,
+button.cws_add_to_compare.active,
+.wp-block-ugb-image-box.cws_image_1 .ugb-image-box__item:hover .ugb-image-box__content,
+.cws-widget.filter_size ul li a:hover
+{ border-color: @@primary; }
+
+.wpforms-container input:hover
+{ border-color: @@primary !important; }
+
+/*=================== SECONDARY COLOR ==================*/
+
+/*=================== BACKGROUND COLOR =================*/
+
+}
+
+/*========================================================
+==================== ONLY TABLETS COLORS =================
+========================================================*/
+@media 
+	screen and (max-width: 1199px), /*Check, is device a tablet*/
+	screen and (max-width: 1366px) and (any-hover: none) /*Enable this styles for iPad Pro 1024-1366*/
+{
+
+}

@@ -1,0 +1,55 @@
+/*  --------------------
+	Banner Widget styles
+--------------------  */
+.cws-widget.cws-banner{
+	position: relative;
+	line-height: 0px;
+	&:hover{
+		&:after{
+			opacity: 1;
+		}
+		.hover_img{
+			background-size: 107%;
+		}
+	}
+	&:after{
+		content: '';
+		position: absolute;
+		left: 0; right: 0;
+		top: 0; bottom: 0;
+		background-color: rgba(255,255,255, .4);
+		opacity: 0;
+		pointer-events: none;
+		@include transition(opacity .3s ease-in-out);
+	}
+	.bg_wrapper{
+		position: relative;
+		overflow: hidden;
+	}
+	.hover_img{
+		position: absolute;
+		left: 0; right: 0;
+		top: 0; bottom: 0;
+		background-size: 100%;
+		background-position: center center;
+		background-repeat: no-repeat;
+		@include transition(background-size .3s ease-in-out);
+	}
+	.banner-content-wrapper{
+		position: absolute;
+		z-index: 1;
+		left: 20px;
+		right: 20px;
+		bottom: 20px;
+		background-color: rgba(255,255,255, .85);
+		padding: 5px 15px;
+		text-align: center;
+		h5{
+			margin: 0;
+			line-height: 21px;
+		}
+		p{
+			line-height: 17px;
+		}
+	}
+}

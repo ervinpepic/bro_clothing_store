@@ -1,0 +1,59 @@
+/*  --------------------
+	Woo Slider Widget styles
+--------------------  */
+.cws-widget{
+	.price_slider_wrapper{
+		.price_slider{
+			margin: 4px 5px 0;
+			position: relative;
+			background-color: #e5e5e5;
+			.ui-slider-range{
+				height: 2px;
+				position: relative;
+			}
+			.ui-slider-handle{
+				position: absolute;
+				@include border-radius(50%);
+				width: 10px;
+				height: 10px;
+				top: -4px;
+				margin-left: -5px;
+			}
+		}
+		.price_slider_amount{
+			margin-top: 20px;
+			@include clearfix();
+			.button{
+				float: right;
+				padding: 0 16px;
+				font-weight: 400;
+				border-radius: 0;
+				border: 1px solid;
+				background-color: transparent;
+			}
+		}
+	}
+}
+
+/*  --------------------
+	Woo Slider Widget media styles
+--------------------  */
+@media 
+	screen and (min-width: 1367px), /*Disable this styles for iPad Pro 1024-1366*/
+	screen and (min-width: 1200px) and (any-hover: hover), /*Check, is device a desktop (Not working on IE & FireFox)*/
+	screen and (min-width: 1200px) and (min--moz-device-pixel-ratio:0), /*Check, is device a desktop with firefox*/
+	screen and (min-width: 1200px) and (-ms-high-contrast: none), /*Check, is device a desktop with IE 10 or above*/
+	screen and (min-width: 1200px) and (-ms-high-contrast: active) /*Check, is device a desktop with IE 10 or above*/
+{
+	.cws-widget{
+		.price_slider_wrapper{
+			.price_slider_amount{
+				.button{
+					&:hover{
+						color: #fff;
+					}
+				}
+			}
+		}
+	}
+}

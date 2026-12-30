@@ -1,0 +1,151 @@
+/*  --------------------
+	WPML extra styles
+--------------------  */
+.site-footer{
+	.wpml-ls{
+		width: 11.5em;
+		ul{
+			li{
+				a{
+					border: 0;
+					&.wpml-ls-item-toggle{
+						&:after{
+							content: '\eac9';
+							font-family: 'cwsicon';
+							border: 0;
+							font-size: 24px;
+							top: 50%;
+							@include transform(translateY(-50%));
+						}
+					}
+				}
+				&:before{
+					display: none;
+				}
+				.wpml-ls-sub-menu{
+					padding: 15px;
+					background-color: #fff;
+					top: auto;
+					bottom: 100%;
+					@include box-shadow(0 4px 10px 0 rgba(0, 0, 0, 0.1));
+					border: 0;
+					li{
+						a{
+							padding: 5px;
+						}
+					}
+				}
+			}
+		}
+	}
+}
+aside{
+	.wpml-ls{
+		width: 100%;
+		border: 0;
+		ul{
+			li{
+				border: 0;
+				a{
+					border: 0;
+					&.wpml-ls-item-toggle{
+						&:after{
+							content: '\eac8';
+							font-family: 'cwsicon';
+							border: 0;
+							font-size: 24px;
+							top: 50%;
+							@include transform(translateY(-50%));
+						}
+					}
+				}
+				.wpml-ls-sub-menu{
+					border: 0;
+					@include box-shadow(0 4px 10px 0 rgba(0, 0, 0, 0.1));
+					li{
+						a{
+							padding: 5px 10px;
+							position: relative;
+						}
+					}
+				}
+			}
+		}
+	}
+}
+.header_icons{
+	.wpml-ls{
+		top: -1px;
+		width: auto;
+		ul{
+			li{
+				&:before{
+					display: none;
+				}
+				a{
+					&.js-wpml-ls-item-toggle{
+						padding: 0 17px 0 0;
+						overflow: hidden;
+					}
+					&.wpml-ls-item-toggle{
+						&:after{
+							content: '\eac8';
+							font-family: 'cwsicon';
+							border: 0;
+							font-size: 20px;
+							top: 50%;
+							@include transform(translateY(-50%));
+							right: -5px;
+						}
+					}
+				}
+				.wpml-ls-sub-menu{
+					width: 170px;
+					padding: 15px;
+					background-color: #fff;
+					@include box-shadow(0 4px 10px 0 rgba(0, 0, 0, 0.1));
+					border: 0;
+					left: auto;
+					top: calc(100% + 10px);
+					&:before{
+						content: '';
+						position: absolute;
+						top: -10px; bottom: 0;
+						left: 0; right: 0;
+					}
+					li{
+						a{
+							padding: 5px;
+						}
+					}
+				}
+			}
+		}
+	}
+}
+.mobile_secondary_info{
+	.wpml-ls{
+		width: 100%;
+		ul{
+			li{
+				&:before{
+					display: none;
+				}
+				a{
+					padding: 0;
+					line-height: 23px;
+					background-color: transparent;
+					&.wpml-ls-item-toggle{
+						&:after{
+							display: none;
+						}
+					}
+				}
+				.wpml-ls-sub-menu{
+					visibility: visible;
+					opacity: 1;
+				}
+			}
+		}
+	}
+}

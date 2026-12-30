@@ -1,0 +1,28 @@
+/*  ====================
+	Header styles
+====================  */
+body:not(.active){
+	.site-header,
+	.cws_header_template{
+		position: relative;
+		z-index: 9;	
+	}
+}
+
+@import "_logotype";
+
+@import "_header_icons";
+
+@import "_top-bar";
+
+@import "_menu-box";
+
+@import "_breadcrumbs";
+
+@import "_site-title";
+
+@import "_sticky-header";
+
+@import "_mobile-header";
+
+@import "_site_search";

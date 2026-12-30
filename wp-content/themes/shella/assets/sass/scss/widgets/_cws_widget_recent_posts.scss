@@ -1,0 +1,25 @@
+/*  --------------------
+	Recent Posts Widget styles
+--------------------  */
+.cws-widget.cws-recent-posts{
+	.recent_posts_wrapper{
+		li{
+			padding: 20px 0;
+			&:first-child{
+				padding-top: 0;
+			}
+			&:last-child{
+				padding-bottom: 0;
+			}
+			h5{
+				margin-bottom: 5px;
+			}
+			p{
+				font-style: italic;
+				.author{
+					text-transform: uppercase;
+				}
+			}
+		}
+	}
+}

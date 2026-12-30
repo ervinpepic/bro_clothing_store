@@ -1,0 +1,27 @@
+/*  --------------------
+	CWS VC Filter Products styles
+--------------------  */
+.cws_filter_products{
+	.cws_filter_products_wrapper{
+		@include flex(row, wrap, center, center);
+		margin-bottom: 25px;
+		&.loading{
+			cursor: wait;
+			.cws_filter_product{
+				pointer-events: none;
+			}
+		}
+		.cws_filter_product{
+			font-size: 18px;
+			line-height: 24px;
+			margin: 0 10px 10px;
+			cursor: pointer;
+			&:before{
+				display: none;
+			}
+		}
+	}
+	.cws_filter_products_content{
+		position: relative;
+	}
+}

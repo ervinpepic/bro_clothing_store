@@ -1,0 +1,213 @@
+/*  --------------------
+	Woo Archive grid styles
+--------------------  */
+.woocommerce{
+	&.columns-1{
+		ul.products{
+			li.product{
+				width: 100%;
+			}
+		}
+	}
+	&.columns-2{
+		ul.products{
+			li.product{
+				width: 50%;
+			}
+		}	
+	}
+	&.columns-3{
+		ul.products{
+			li.product{
+				width: 33.33%;
+			}
+		}
+	}	
+	&.columns-4{
+		ul.products{
+			li.product{
+				width: 25%;
+			}
+		}
+	}
+} 
+ul.products{
+	@include flex-important(row, wrap, normal, flex-start);
+	margin: 0 -15px;
+	&.columns-2{
+		li.product{
+			width: 50%;
+		}
+	}
+	&.columns-3{
+		li.product{
+			width: 33.33%;
+		}
+	}
+	&.columns-4{
+		li.product{
+			width: 25%;
+		}
+	}
+	li.product{
+		padding: 0 15px;
+		.woocommerce-loop-product__link{
+			display: block;
+			line-height: 0px;
+			position: relative;
+			overflow: hidden;
+			.cws_tags_wrapper{
+				left: 10px;
+			}
+			.cws_quick_view{
+				position: absolute;
+				width: 35px;
+				height: 35px;
+				background-color: #fff;
+				color: #000;
+				top: 10px;
+				right: 10px;
+				@include border-radius(50%);
+				opacity: 0;
+				@include inline-flex(center, center);
+				@include transition(opacity .2s ease);
+				&:before{
+					content: '\ea7d';
+					font-family: 'cwsicon';
+					font-size: 20px;
+				}
+			}
+			.cws_loop_image_buttons{
+				position: absolute;
+				right: 10px;
+				bottom: 10px;
+				opacity: 0;
+				@include transition(opacity .2s ease);
+				span{
+					width: 35px;
+					height: 35px;
+					position: relative;
+					background-color: #fff;
+					color: #000;
+					@include border-radius(50%);
+					@include inline-flex(center, center);
+					@include transition(all .2s ease);
+					&:before{
+						font-family: 'cwsicon';
+						font-size: 20px;
+					}
+					&.prev{
+						margin-right: 3px;
+						&:before{
+							content: '\e9e9';
+						}
+					}
+					&.next{
+						&:before{
+							content: '\e9ea';
+						}
+					}
+				}
+			}
+		}
+		.woocommerce-product-details__short-description{
+			display: none;
+		}
+		.woocommerce-loop-product__title{
+			padding: 0;
+			font-size: 13px;
+			line-height: 18px;
+			margin: 15px 0 3px;
+		}
+		.price{
+			margin-bottom: 5px;
+		}
+		.button{
+			margin-top: 10px;
+			margin-bottom: 10px;
+			margin-right: 10px;
+		}
+		.variations{
+			margin-bottom: 0;
+		}
+		.single_variation{
+			display: none !important;
+		}
+	}
+}
+
+/*  --------------------
+	Woo Archive grid media styles
+--------------------  */
+@media 
+	screen and (min-width: 1367px), /*Disable this styles for iPad Pro 1024-1366*/
+	screen and (min-width: 1200px) and (any-hover: hover), /*Check, is device a desktop (Not working on IE & FireFox)*/
+	screen and (min-width: 1200px) and (min--moz-device-pixel-ratio:0), /*Check, is device a desktop with firefox*/
+	screen and (min-width: 1200px) and (-ms-high-contrast: none), /*Check, is device a desktop with IE 10 or above*/
+	screen and (min-width: 1200px) and (-ms-high-contrast: active) /*Check, is device a desktop with IE 10 or above*/
+{
+	ul.products{
+		li.product{
+			.woocommerce-loop-product__link{
+				&:hover{
+					.cws_quick_view{
+						opacity: 1;
+					}
+					.cws_loop_image_buttons{
+						opacity: 1;
+					}
+				}
+				.cws_loop_image_buttons{
+					span{
+						&:hover{
+							color: #fff;
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 1199px){
+	ul.products{
+		li.product{
+			.woocommerce-loop-product__link{
+				.cws_quick_view{
+					opacity: 1;
+				}
+				.cws_loop_image_buttons{
+					opacity: 1;
+				}
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 991px){
+	ul.products.columns-4,
+	.woocommerce.columns-4 ul.products{
+		li.product{
+			width: 33.3%;
+		}
+	}
+}
+
+@media screen and (max-width: 767px){
+	ul.products{
+		@include justify-content(center);
+	}
+	ul.products.columns-2,
+	ul.products.columns-3,
+	ul.products.columns-4,
+	.woocommerce.columns-2 ul.products,
+	.woocommerce.columns-3 ul.products,
+	.woocommerce.columns-4 ul.products{
+		li.product{
+			width: 100%;
+			max-width: 360px;
+			margin-left: auto;
+			margin-right: auto;
+		}
+	}
+}

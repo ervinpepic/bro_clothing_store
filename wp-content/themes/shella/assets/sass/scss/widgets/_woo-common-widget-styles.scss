@@ -1,0 +1,78 @@
+/*  ====================
+	Woo Common Widgets styles
+====================  */
+.cws-widget{
+	.product_list_widget{
+		li{
+			border-bottom: 0;
+			padding: 0;
+			margin-bottom: 20px;
+			@include clearfix();
+			&:last-child{
+				margin-bottom: 5px;
+			}
+			a{
+				line-height: 17px;
+				img{
+					float: left;
+					width: 100px;
+					margin-right: 20px;
+					margin-left: 0;
+				}
+				.product-title{
+					display: block;
+					font-size: 13px;
+					line-height: 17px;
+					font-weight: 400;
+					position: relative;
+				}
+			}
+			.quantity{
+				display: block;
+			}
+			.reviewer{
+				display: inline-block;
+				margin-top: 10px;
+			}
+			del .amount,
+			ins .amount,
+			.amount{
+				font-weight: 400;
+			}
+			.amount{
+				display: inline-block;
+				font-size: 17px;
+				margin-top: 10px;
+			}
+			del .amount{
+				font-size: 13px;
+				text-decoration: line-through;
+			}
+			ins{
+				background-color: transparent;
+			}
+		}
+	}
+	.wc-layered-nav-rating{
+		a{
+			font-size: 13px;
+			.star-rating{
+				top: 1px;
+				float: left;
+				margin-top: 3px;
+			}
+		}
+	}
+	.star-rating{
+		margin-top: 8px;
+		margin-right: 5px;
+		font-size: 12px;
+		width: calc(5.4em + 4px);
+		display: block;
+	}
+}
+.woocommerce-widget-layered-nav-list{
+	.woocommerce-widget-layered-nav-list__item{
+		padding: 10px 0;
+	}
+}

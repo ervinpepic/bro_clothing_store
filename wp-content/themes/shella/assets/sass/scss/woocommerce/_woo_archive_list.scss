@@ -1,0 +1,111 @@
+/*  --------------------
+	Woo Archive list styles
+--------------------  */
+ul.products.list{
+	display: block !important;
+	li.product{
+		@include flex(row, nowrap, normal, flex-start);
+		.woocommerce-loop-product__link{
+			display: inline-block;
+			float: none;
+			width: 370px;
+			@include flex-shrink(0);
+			@include transition(none);
+			margin-right: 30px;
+			img{
+				float: none;
+				margin: 0 !important;
+				width: 370px !important;
+			}
+		}
+		.product_content_wrapper{
+			> *{
+				float: none !important;
+			}
+			.product_title_link{
+				display: inline-block;
+				h2{
+					font-size: 18px;
+					line-height: 24px;
+					padding: 0;
+					margin: 0;
+				}
+			}
+			.woocommerce-product-details__short-description{
+				margin: 12px 0;
+				display: block;
+				width: 100%;
+			}
+			.price{
+				display: inline-block;
+				margin-top: 15px;
+				width: 100%;
+				clear: both;
+			}
+			.button{
+				margin-top: 10px;
+				margin-bottom: 10px;
+			}
+			.star-rating{
+				margin-top: 7px;
+			}
+			.variations{
+				margin-bottom: 0;
+			}
+			.gridlist-buttonwrap{
+				margin: 0;
+				width: 100%;
+				clear: both;
+			}
+			.single_variation{
+				display: none !important;
+			}
+		}
+	}
+}
+
+/*  --------------------
+	Woo Archive list media styles
+--------------------  */
+@media screen and (max-width: 767px){
+	ul.products.list{
+		li.product{
+			display: block;
+			@include clearfix();
+			.woocommerce-loop-product__link{
+				width: 45%;
+				float: left;
+				margin-right: 20px;
+				margin-bottom: 5px;
+				.cws_loop_image_buttons span,
+				.cws_quick_view{
+					width: 30px;
+					height: 30px;
+					&:before{
+						font-size: 18px;
+					}
+				}
+			}
+			.product_content_wrapper{
+				margin-top: 15px;
+				.product_title_link{
+					h2{
+						font-size: 15px;
+						line-height: 23px;
+					}
+				}
+				.product_title_link,
+				.price,
+				.woocommerce-product-details__short-description{
+					max-width: calc(55% - 20px);
+				}
+				.price{
+					margin-bottom: 15px;
+				}
+				.woocommerce-product-details__short-description{
+					display: inline;
+				}
+			}
+		}			
+	}
+}

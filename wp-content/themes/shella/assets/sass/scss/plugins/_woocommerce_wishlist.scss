@@ -1,0 +1,21 @@
+/*  --------------------
+	WishList extra styles
+--------------------  */
+body .tinv-wishlist .tinvwl_add_to_wishlist_button.tinvwl-icon-heart:before, 
+body.woocommerce ul.products li.product a.tinvwl-button.tinvwl_add_to_wishlist_button.tinvwl-icon-heart:before,
+body.woocommerce-page ul.products li.product a.tinvwl-button.tinvwl-icon-heart.tinvwl_add_to_wishlist_button:before, 
+body a.sidr-class-wishlist_products_counter.sidr-class-top_wishlist-heart:before, 
+body a.wishlist_products_counter.top_wishlist-heart:before, 
+body span.wishlist_products_counter.top_wishlist-heart:before{
+	content: '\ea97';
+	font-family: 'cwsicon' !important;
+}
+body.woocommerce ul.products li.product a.tinvwl-button.tinvwl_add_to_wishlist_button.tinvwl-icon-heart.tinvwl-product-in-list:before, 
+body.woocommerce-page ul.products li.product a.tinvwl-button.tinvwl-icon-heart.tinvwl_add_to_wishlist_button.tinvwl-product-in-list:before, 
+body a.wishlist_products_counter.top_wishlist-heart.wishlist-counter-with-products:before, 
+body span.wishlist_products_counter.top_wishlist-heart.wishlist-counter-with-products:before{
+	content: '\ea97';
+}
+body .tinv-wishlist .tinvwl_add_to_wishlist_button.tinvwl-icon-heart.tinvwl-product-in-list:before{
+	content: '\ea98';
+}

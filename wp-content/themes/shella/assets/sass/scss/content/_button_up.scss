@@ -1,0 +1,22 @@
+/*  --------------------
+	Button up styles
+--------------------  */
+.button-up{
+	position: fixed;
+	right: 10px;
+	bottom: -40px;
+	width: 30px;
+	height: 30px;
+	@include inline-flex(center, center);
+	cursor: pointer;
+	@include transition(bottom .3s ease-in-out);
+	&.active{
+		bottom: 10px;
+	}
+	&:before{
+		content: '\e9f1';
+		font-family: 'cwsicon';
+		font-size: 22px;
+		display: inline-block;
+	}
+}

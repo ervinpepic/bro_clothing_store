@@ -1,0 +1,126 @@
+/*  --------------------
+	WP Forms extra styles
+--------------------  */
+.cws_newsletter_form_wrapper{
+	.wpforms-container{
+		.wpforms-submit-container{
+			.wpforms-submit{
+				color: #fff !important;
+			}
+		}
+	}	
+}
+.wpforms-container{
+	&.wpforms-container-full{
+		margin-bottom: 0;
+		.wpforms-form{
+			.wpforms-field-label{
+				font-weight: 400;
+				font-size: 15px;
+				line-height: 17px;
+			}
+			textarea{
+				font-size: 13px !important;
+				border-radius: 0 !important;
+				border-color: #e5e5e5 !important;
+			}
+		}
+	}
+	input{
+		height: 36px !important;
+		font-size: 13px !important;
+		border-radius: 0 !important;
+		border-color: #e5e5e5 !important;
+	}
+	.wpforms-submit-container{
+		.wpforms-submit{
+			background-color: #fff !important;
+		}
+	}
+}
+.cws_newsletter{
+	form.wpforms-form{
+		@include flex(row, nowrap, space-between, flex-start);
+		.wpforms-field-container{
+			width: 100%;
+			margin-right: 10px;
+			.wpforms-has-error{
+				padding-bottom: 20px;
+			}
+		}
+		label.wpforms-error{
+			position: absolute;
+			margin-top: 5px;
+		}
+		.wpforms-submit-container{
+			padding: 10px 0 0;
+		}
+	}
+}
+.wpforms-container{
+	&.white{
+		input{
+			background-color: transparent !important;
+			color: #e5e5e5 !important;
+			border-color: #3e3e3e !important;
+			&:focus{
+				border-color: #fff !important;
+			}
+		}
+		.wpforms-submit-container{
+			.wpforms-submit{
+				background-color: transparent !important;
+				border-color: #fff !important;
+				color: #fff !important;
+			}
+		}
+	}
+}
+
+/*  --------------------
+	WP Forms media styles
+--------------------  */
+@media 
+	screen and (min-width: 1367px), /*Disable this styles for iPad Pro 1024-1366*/
+	screen and (min-width: 1200px) and (any-hover: hover), /*Check, is device a desktop (Not working on IE & FireFox)*/
+	screen and (min-width: 1200px) and (min--moz-device-pixel-ratio:0), /*Check, is device a desktop with firefox*/
+	screen and (min-width: 1200px) and (-ms-high-contrast: none), /*Check, is device a desktop with IE 10 or above*/
+	screen and (min-width: 1200px) and (-ms-high-contrast: active) /*Check, is device a desktop with IE 10 or above*/
+{
+	.wpforms-container{
+		.wpforms-submit-container{
+			.wpforms-submit{
+				&:hover{
+					background-color: transparent !important;
+					color: #fff !important;
+				}
+			}
+		}
+		&.white{
+			input{
+				&:hover{
+					border-color: #fff !important;
+				}
+			}
+			.wpforms-submit-container{
+				.wpforms-submit{
+					&:hover{
+						background-color: #fff !important;
+					}
+				}
+			}
+		}
+	}
+	.cws_newsletter_form_wrapper{
+		.wpforms-container{
+			.wpforms-submit-container{
+				.wpforms-submit{
+					&:hover{
+						background-color: transparent !important;
+						color: #fff !important;
+					}
+				}
+			}
+		}	
+	}
+}

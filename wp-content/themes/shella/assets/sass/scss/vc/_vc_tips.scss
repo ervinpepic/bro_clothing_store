@@ -1,0 +1,106 @@
+/*  --------------------
+	CWS VC Tips styles
+--------------------  */
+.cws_tips_module{
+	.cws_tips_wrapper{
+		position: relative;
+		.cws_tip{
+			position: absolute;
+			&.active{
+				.tip_trigger{
+					&:before{
+						width: 35px;
+						height: 35px;
+						opacity: .9;
+					}
+				}
+				.tip_info_wrapper{
+					pointer-events: auto;
+					opacity: 1;
+				}
+			}
+			.tip_trigger{
+				display: inline-block;
+				position: relative;
+				width: 10px;
+				height: 10px;
+				&:before{
+					content: '';
+					position: absolute;
+					left: 50%;
+					top: 50%;
+					@include transform(translate(-50%, -50%));
+					@include border-radius(50%);
+					width: 20px;
+					height: 20px;
+					background-color: #fff;
+					opacity: .85;
+					@include transition(all .2s ease);
+				}
+				&:after{
+					content: '';
+					position: absolute;
+					left: 0px;
+					top: 0px;
+					@include border-radius(50%);
+					width: 100%;
+					height: 100%;
+					background-color: #141414;
+				}
+			}
+			.tip_info_wrapper{
+				padding: 6px 15px 5px;
+				max-width: 140px;
+				background-color: #fff;
+				position: absolute;
+				left: calc(100% - 5px);
+				bottom: calc(100% - 7px);
+				pointer-events: none;
+				opacity: 0;
+				z-index: 2;
+				img{
+					margin: -6px -15px 5px;
+					width: 140px;
+					max-width: none;
+				}
+				p{
+					margin: 0 0 3px;
+				}
+				span{
+					font-size: 17px;
+				}
+			}
+		}
+	}
+}
+
+/*  --------------------
+	CWS VC Tips media styles
+--------------------  */
+@media 
+	screen and (min-width: 1367px),
+	screen and (min-width: 1200px) and (any-hover: hover), 
+	screen and (min-width: 1200px) and (min--moz-device-pixel-ratio:0),
+	screen and (min-width: 1200px) and (-ms-high-contrast: none),
+	screen and (min-width: 1200px) and (-ms-high-contrast: active)
+{
+	.cws_tips_module{
+		.cws_tips_wrapper{
+			.cws_tip{
+				&:hover{
+					.tip_trigger{
+						&:before{
+							width: 35px;
+							height: 35px;
+							opacity: .9;
+						}
+					}
+					.tip_info_wrapper{
+						pointer-events: auto;
+						opacity: 1;
+					}
+				}
+			}
+		}
+	}
+}

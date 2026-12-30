@@ -1,0 +1,25 @@
+/*  -------------------
+	Icon list extra styles
+-------------------  */
+.cws_footer_template{
+	.header_icons{
+		> *{
+			&:hover{
+				.hidden_title{
+					top: auto;
+					bottom: 100%;
+				}
+			}
+			.hidden_title{
+				bottom: 50%;
+				top: auto;
+				&:before{
+					border-width: 4px 4px 0px 4px;
+					border-color: #141414 transparent transparent transparent;
+					bottom: auto;
+					top: 100%;
+				}
+			}
+		}
+	}
+}

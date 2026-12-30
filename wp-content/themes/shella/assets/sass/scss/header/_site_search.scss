@@ -1,0 +1,91 @@
+/*  -------------------
+	Site search styles
+-------------------  */
+.search-trigger{
+	cursor: pointer;
+	text-transform: uppercase;
+	font-size: 13px;
+	@include transition(color .2s ease);
+	.hidden_title{
+		text-transform: none;
+	}
+	&:after{
+		content: '\ea8b';
+		font-family: 'cwsicon';
+		display: inline-block;
+		margin-left: 5px;
+		font-size: 20px;
+		vertical-align: middle;
+		position: relative;
+		top: -1px;
+	}
+}
+.site-search{
+	position: fixed;
+	left: 0;
+	top: 0;
+	width: 100%;
+	background-color: #fff;
+	padding: 25px 0 30px;
+	z-index: 11;
+	&.hidden{
+		display: none;
+	}
+	.search-title{
+		font-size: 13px;
+	}
+	.close-search{
+		position: absolute;
+		right: 15px;
+		top: 0;
+		cursor: pointer;
+		&:before{
+			content: '\ea87';
+			font-family: 'cwsicon';
+			font-size: 20px;
+		}
+	}
+	.search-form{
+		margin-top: 15px;
+		position: relative;
+		.success-search{
+			display: none;
+		}
+		.label{
+			&:after{
+				content: '\ea8b';
+				font-family: 'cwsicon';
+				position: absolute;
+				right: 0;
+				top: 0;
+				font-size: 30px;
+				line-height: initial;
+			}
+			.search-field{
+				@include border-radius(0);
+				font-size: 24px;
+				border-width: 0 0 1px 0;
+				padding: 0 60px 14px 0;
+				border-color: #e5e5e5;
+				&:focus{
+					border-color: #e5e5e5;
+				}
+			}
+			.search-submit{
+				position: absolute;
+				right: 0;
+				top: 0;
+				margin: 0;
+				height: 100%;
+				padding: 0;
+				width: 45px;
+				background-color: transparent;
+				border: 0;
+				z-index: 1;
+				.page-submit{
+					display: none;
+				}
+			}
+		}
+	}
+}

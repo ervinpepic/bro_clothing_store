@@ -1,0 +1,92 @@
+/*  --------------------
+	Cookies notification box styles
+--------------------  */
+.cws-cookies-notification{
+	display: none;
+	position: fixed;
+	bottom: 15px;
+	left: 15px;
+	max-width: 435px;
+	padding: 20px;
+	opacity: .9;
+	z-index: 10;
+	@include transition(opacity .2s ease, transform .25s ease);
+	&.disabled{
+		opacity: 0;
+	}
+	&.active{
+		opacity: .75;
+	}
+	p{
+		font-size: 14px;
+		line-height: 18px;
+		color: #fff;
+	}
+	.buttons{
+		margin-top: 15px;
+		@include flex(row, wrap, flex-end, center);
+		a{
+			color: #fff;
+			display: inline-block;
+			&:not(:first-child){
+				margin-left: 20px;
+			}
+			&.privacy{
+				color: #858585;
+			}
+			&.apply{
+				cursor: pointer;
+				text-decoration: underline;
+				&:after{
+					content: '\ea75';
+					font-size: 20px;
+					vertical-align: middle;
+					font-family: 'cwsicon';
+					display: inline-block;
+				}
+			}
+		}
+	}
+}
+
+/*  --------------------
+	Cookies notification box media styles
+--------------------  */
+@media 
+	screen and (min-width: 1367px), /*Disable this styles for iPad Pro 1024-1366*/
+	screen and (min-width: 1200px) and (any-hover: hover), /*Check, is device a desktop (Not working on IE & FireFox)*/
+	screen and (min-width: 1200px) and (min--moz-device-pixel-ratio:0), /*Check, is device a desktop with firefox*/
+	screen and (min-width: 1200px) and (-ms-high-contrast: none), /*Check, is device a desktop with IE 10 or above*/
+	screen and (min-width: 1200px) and (-ms-high-contrast: active) /*Check, is device a desktop with IE 10 or above*/
+{
+	.cws-cookies-notification{
+		.buttons{
+			a{
+				&.privacy{
+					&:hover{
+						color: #fff;
+					}
+				}
+				&.apply{
+					&:hover{
+						text-decoration: none;
+					}
+				}
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 767px){
+	.cws-cookies-notification{
+		max-width: calc(100% - 30px);
+		padding: 15px;
+		p{
+			font-size: 13px;
+			line-height: 17px;
+		}
+		.buttons{
+			margin-top: 10px;
+		}
+	}
+}

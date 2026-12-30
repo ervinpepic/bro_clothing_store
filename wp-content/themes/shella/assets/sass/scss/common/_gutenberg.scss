@@ -1,0 +1,10 @@
+/*  --------------------
+	Gutenberg extra styles
+--------------------  */
+body:not(.single){
+	.alignwide{
+		width: 100%;
+		left: 0;
+		@include transform(translateX(0));
+	}
+}

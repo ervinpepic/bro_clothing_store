@@ -1,0 +1,45 @@
+/*  --------------------
+	CWS VC Text styles
+--------------------  */
+.cws_textmodule_content_wrapper{
+	overflow: auto;
+	-webkit-overflow-scrolling: touch;
+}
+.site-footer,
+.cws_footer_template{
+	p:not(:last-child):not(:empty){
+		margin-bottom: 0;
+	}
+}
+
+/*  --------------------
+	CWS VC Text media styles
+--------------------  */
+@media 
+	screen and (min-width: 1367px),
+	screen and (min-width: 1200px) and (any-hover: hover),
+	screen and (min-width: 1200px) and (min--moz-device-pixel-ratio:0),
+	screen and (min-width: 1200px) and (-ms-high-contrast: none),
+	screen and (min-width: 1200px) and (-ms-high-contrast: active)
+{
+	.cws_textmodule.border_on_hover{
+		position: relative;
+		&:before{
+			content: '';
+			position: absolute;
+			left: 0;
+			right: 0;
+			bottom: 0;
+			top: 0;
+			border-width: 1px;
+			border-style: solid;
+			opacity: 0;
+			pointer-events: none;
+		}
+		&:hover{
+			&:before{
+				opacity: 1;
+			}
+		}
+	}	
+}

@@ -1,0 +1,21 @@
+/*  --------------------
+	CWS VC Menu List styles
+--------------------  */
+.cws_menu_list_module{
+	.menu-item{
+		a{
+			padding-left: 5px !important;
+			padding-right: 5px !important;
+		}
+		.mm_tag{
+			margin-left: 5px;
+			display: inline-block;
+			color: #fff;
+			padding: 1px 3px 0;
+			font-size: 9px;
+			line-height: 13px;
+			position: relative;
+			top: -1px;
+		}
+	}
+}

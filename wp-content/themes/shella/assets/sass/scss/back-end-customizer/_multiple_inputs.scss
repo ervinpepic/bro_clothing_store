@@ -1,0 +1,10 @@
+/* -----> Multiple Inputs <----- */
+.multiple_inputs_wrapper{
+	@include flex(row, nowrap, normal, normal);
+	margin: 0 -6px;
+	input{
+		padding: 8px;
+		@include border-radius(3px);
+		margin: 0 6px !important;
+	}
+}

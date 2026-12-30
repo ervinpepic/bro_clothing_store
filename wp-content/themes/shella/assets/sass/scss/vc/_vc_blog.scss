@@ -1,0 +1,66 @@
+/*  --------------------
+	CWS VC Blog styles
+--------------------  */
+.blog{
+	&.layout_small{
+		.content_inner{
+			.post-inner{
+				@include flex(row, nowrap, flex-start, flex-start);
+				.post-image{
+					width: calc(50% - 30px);
+					margin-right: 30px;
+					margin-bottom: 0;
+				}
+				.toggle-content{
+					width: 50%;
+					text-align: left;
+					> .post-title,
+					> .post-meta-wrapper{
+						display: none;
+					}
+					.hidden{
+						position: relative;
+						display: block;
+						padding: 0;
+						background-color: transparent;
+						.post-categories{
+							margin-bottom: 10px;
+						}
+						.post-title{
+							margin-top: 0;
+							margin-bottom: 10px;
+						}
+						.post-content{
+							margin-top: 20px;
+						}
+						.post-meta-wrapper{
+							> *{
+								display: block;
+								&:not(:first-child){
+									margin-top: 5px;
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+/*  --------------------
+	CWS VC Blog media styles
+--------------------  */
+@media screen and (max-width: 991px){
+	.blog{
+		&.layout_small{
+			.content_inner{
+				.post-inner{
+					.post-image{
+						margin-right: 20px;
+					}
+				}
+			}
+		}
+	}
+}

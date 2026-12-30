@@ -1,0 +1,87 @@
+/*  --------------------
+	Comments
+--------------------  */
+.bypostauthor{
+	border: 1px solid transparent;
+}
+body.page{
+	.comments-area{
+		margin-top: 59px;
+	}
+}
+.comments-area{
+	padding-top: 59px;
+	border-top: 1px solid #e5e5e5;
+}
+.comment-body{
+	@include flex(row, wrap, flex-start, flex-start);
+	.comment-author{
+		margin-right: 30px;
+		margin-bottom: 15px;
+	}
+	.comment-content-wrapper{
+		width: calc(100% - 100px);
+	}
+	.comment-meta{
+		font-style: italic;
+		display: inline-block;
+	}
+	.comment-content{
+		margin-top: 15px;
+		font-size: 15px;
+		line-height: 23px;
+	}
+	.comment-awaiting-moderation{
+		width: 100%;
+	}
+	.comment-buttons{
+		margin-bottom: 56px;
+		padding-bottom: 59px;
+		border-bottom: 1px solid #e3e3e3;
+		text-align: right;
+		width: 100%;
+		> *{
+			display: inline-block;
+			&:not(:last-child){
+				margin-right: 10px;
+			}
+		}
+		a{
+			text-decoration: underline;
+		}
+	}
+}
+.comment-form-cookies-consent{
+	label{
+		display: inline-block;
+		position: relative;
+		top: 2px;
+	}
+}
+.comment{
+	&:not([class*='depth-1']){
+		margin-left: 25px;
+	}
+}
+.comment-navigation{
+	@include flex(row, nowrap, space-between, center);
+	margin-bottom: 25px;
+}
+.comment-respond{
+	.comment-form{
+		margin-bottom: 33px;
+		p{
+			input{
+				vertical-align: middle;
+			}
+		}
+		p:not(:last-child){
+			margin-bottom: 20px;
+		}
+		.form-submit{
+			&:not(:empty){
+				margin-top: 30px;
+			}
+		}
+	}
+}

@@ -1,0 +1,55 @@
+/*  --------------------
+	Blog large styles
+--------------------  */
+.blog_large{
+	width: 100%;
+	margin: 0 auto;
+	.container{
+		max-width: 800px;
+		width: 100%;
+		padding: 0;
+	}
+	.post-inner{
+		.post-image{
+			margin-top: 25px;
+		}
+	}
+	.post{
+		&.sticky{
+			padding: 40px;
+			background-color: #141414;
+			color: #a3a3a3;
+			a,
+			.post-meta-wrapper .post-author span, 
+			strong{
+				color: #fff;
+			}
+			ul li:before{
+				background-color: #fff;
+			}
+		}
+		&:not(:last-of-type){
+			margin-bottom: 35px;
+			border-bottom: 1px solid #e5e5e5;
+		}
+	}
+}
+
+/*  --------------------
+	Blog large media styles
+--------------------  */
+@media screen and (max-width: 1199px){
+	.blog_large{
+		.container{
+			max-width: 750px;
+		}
+	}
+}
+
+@media screen and (max-width: 991px){
+	.blog_large{
+		.container{
+			max-width: 550px;
+		}
+	}
+}

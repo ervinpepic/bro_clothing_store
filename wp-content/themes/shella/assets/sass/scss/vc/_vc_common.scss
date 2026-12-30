@@ -1,0 +1,98 @@
+/*  --------------------
+	VC common styles
+--------------------  */
+#main-content .cws-content{
+	&.background_zoom_in,
+	&.background_zoom_out,
+	&.background_shift_right,
+	&.background_shift_left{
+		> .vc_row{
+			overflow: hidden !important;
+			> .row_hover_effect{
+				position: absolute;
+				left: 0; right: 0;
+				top: 0; bottom: 0;
+				background-image: inherit;
+				background-size: cover;
+				background-position: center center;
+				background-repeat: no-repeat;
+				@include transition(transform .3s linear);
+			}
+			> .cws_column_wrapper{
+				position: relative;
+				z-index: 1;
+			}
+		}
+	}
+	&.background_zoom_out{
+		> .vc_row{
+			> .row_hover_effect{
+				@include transform(scale(1.05));
+			}
+		}
+	}
+	&.background_shift_right{
+		> .vc_row{
+			> .row_hover_effect{
+				left: -40px;
+			}
+		}
+	}
+	&.background_shift_left{
+		> .vc_row{
+			> .row_hover_effect{
+				right: -40px;
+			}
+		}
+	}
+}
+
+/*  --------------------
+	VC common media styles
+--------------------  */
+@media 
+	screen and (min-width: 1367px),
+	screen and (min-width: 1200px) and (any-hover: hover),
+	screen and (min-width: 1200px) and (min--moz-device-pixel-ratio:0),
+	screen and (min-width: 1200px) and (-ms-high-contrast: none),
+	screen and (min-width: 1200px) and (-ms-high-contrast: active)
+{
+	#main-content .cws-content{
+		&.background_zoom_in{
+			> .vc_row{
+				&:hover{
+					> .row_hover_effect{
+						@include transform(scale(1.05));
+					}
+				}
+			}
+		}
+		&.background_zoom_out{
+			> .vc_row{
+				&:hover{
+					> .row_hover_effect{
+						@include transform(scale(1));
+					}
+				}
+			}
+		}
+		&.background_shift_right{
+			> .vc_row{
+				&:hover{
+					> .row_hover_effect{
+						@include transform(translateX(40px));
+					}
+				}
+			}
+		}
+		&.background_shift_left{
+			> .vc_row{
+				&:hover{
+					> .row_hover_effect{
+						@include transform(translateX(-40px));
+					}
+				}
+			}
+		}
+	}
+}

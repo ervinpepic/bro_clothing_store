@@ -1,0 +1,378 @@
+/*  -------------------
+	Menus styles
+-------------------  */
+.menu-box{
+	border-bottom: 1px solid #e5e5e5;
+	.container{
+		@include flex(row, nowrap, space-between, center);
+	}
+}
+.vc_wp_custommenu{
+	&.alignleft{
+		nav[class^="menu-"] > ul{
+			@include justify-content(flex-start);
+		}
+	}
+	&.aligncenter{
+		nav[class^="menu-"] > ul{
+			@include justify-content(center);
+		}
+	}
+	&.alignright{
+		nav[class^="menu-"] > ul{
+			@include justify-content(flex-end);
+		}
+	}
+}
+nav[class^="menu-"]{
+	> ul{
+		@include flex(row, wrap, flex-start, flex-start);
+		> .menu-item{
+			position: relative;
+			cursor: pointer;
+			&:first-of-type{
+				a{
+					padding-left: 0;
+				}
+			}
+			&:last-of-type{
+				a{
+					padding-right: 0;
+				}
+			}
+			&.menu-item-object-megamenu_item,
+			&.menu-item-has-children{
+				> a{
+					&:after{
+						content: '\eac8';
+						font-family: 'cwsicon';
+						display: inline-block;
+						font-size: 20px;
+						margin-left: -2px;
+						margin-right: 2px;
+						margin-top: -1px;
+						vertical-align: top;
+					}
+				}
+			}
+			&.menu-item-object-megamenu_item{
+				> .sub-menu{
+					margin: 0;
+				}
+			}
+			> a{
+				padding-left: 7px;
+				padding-right: 7px;
+				text-transform: uppercase;
+				display: inline-block;
+				font-size: 13px;
+			}
+			> .sub-menu{
+				&.active{
+					> li{
+						opacity: 1;
+					}
+				}
+				> li{
+					opacity: 0;
+					@include transition(opacity .4s linear);
+				}
+			}
+		}
+		.sub-menu{
+			margin: 0 0 0 -10px;
+			display: none;
+			position: absolute;
+			top: calc(100% + 1px);
+			z-index: 11;
+			background: #fff;
+			width: 220px;
+			padding: 15px;
+			@include box-shadow(0 4px 10px 0 rgba(0,0,0,0.1));
+			li{
+				&.menu-item-has-children{
+					> a{
+						position: relative;
+						&:after{
+							content: '\eaca';
+							font-family: 'cwsicon';
+							position: absolute;
+							right: 0;
+							font-size: 20px;
+						}
+					}
+				}
+				&.mobile-parent-link{
+					display: none;
+				}
+				> a{
+					display: block;
+					line-height: 24px;
+					padding-left: 5px;
+					padding-right: 5px;
+					@include transition(none);
+					&:hover,
+					&.active{
+						background-color: #f2f2f2;
+					}
+				}
+			}
+			.sub-menu{
+				left: 100%;
+				top: -10px;
+				margin-left: 0;
+			}
+		}
+		.menu-item-object-megamenu_item{
+			.sub-menu{
+				width: 100vw;
+				.cws_megamenu_item{
+					display: block;
+					margin: 0 auto;
+					max-width: 1170px;
+					ul{
+						margin-left: 0;
+						a{
+							padding: 0;
+						}
+					}
+				}
+			}
+			.wp-block-column:not(:last-child),
+			.wp-block-column:nth-child(odd){
+				margin-right: 0;
+			}
+			.wp-block-column:not(:first-child){
+				margin-left: 0;
+			}
+			.wp-block-columns{
+				margin: 0 -15px;
+				.wp-block-column{
+					padding: 0 15px;
+				}
+			}
+		}
+	}
+	ul{
+		li{
+			padding-left: 0;
+			margin-bottom: 0;
+			&:before{
+				display: none;
+			}
+		}
+	}
+}
+.site-header-mobile{
+	.menu-box{
+		position: fixed;
+		left: -270px;
+		top: 0;
+		width: 270px;
+		height: 100vh;
+		z-index: 10;
+		background-color: #f2f2f2;
+		opacity: 0;
+		overflow: auto;
+		-webkit-overflow-scrolling: touch;
+		@include transition(left .3s ease, opacity .3s ease-in-out);
+		&.active{
+			left: 0;
+			opacity: 1;
+		}
+		.main-menu-wrapper{
+			padding: 20px;
+			background-color: #fff;
+		}
+		nav[class^="menu-"]{
+			overflow-x: hidden;
+			overflow-y: visible;
+			position: relative;
+			-webkit-overflow-scrolling: touch;
+			.close-menu-wrapper{
+				margin-bottom: 10px;
+				.close-menu{
+					display: block;
+					position: relative;
+					height: 20px;
+					&.back{
+						&:before{
+							content: '\e9ef';
+						}
+					}
+					&:before{
+						content: '\ea87';
+						font-family: 'cwsicon';
+						font-size: 20px;
+						color: #000;
+						position: absolute;
+						top: 0;
+					}
+				}
+			}
+			.mobile-search{
+				h3{
+					display: none;
+				}
+				.label{
+					position: relative;
+					.search-field{
+						border-width: 0 0 1px 0;
+						font-size: 18px;
+						padding-left: 0;
+						padding-right: 46px;
+					}
+					.search-submit{
+						position: absolute;
+						right: 0;
+						top: 0;
+						border: 0;
+						background-color: transparent;
+						padding: 0;
+						height: 40px;
+						width: 20px;
+						.page-submit{
+							display: none;
+						}
+						&:before{
+							content: '\ea8b';
+							display: inline-block;
+							font-family: 'cwsicon';
+							font-size: 21px;
+							position: relative;
+						}
+					}
+				}
+			}
+			> ul{
+				margin-top: 30px;
+				@include flex-direction(column);
+				@include transition(left .3s ease-in-out, right .3s ease-in-out);
+				left: 0;
+				> li.menu-item > a,
+				.cws_megamenu_item_title,
+				li.mobile-parent-link > a{
+					font-size: 15px;
+				}
+				.menu-item{
+					width: 100%;
+					position: static;
+					&.menu-item-has-children,
+					&.menu-item-object-megamenu_item{
+						> a{
+							display: block;
+							position: relative;
+							&:after{
+								content: '\e9ea';
+								font-family: 'cwsicon';
+								position: absolute;
+								right: 0;
+								top: 50%;
+								@include transform(translateY(-50%));
+								font-size: 16px;
+							}
+						}
+					}
+					&:not(.menu-item-object-megamenu_item){
+						.sub-menu{
+							.mobile-parent-link{
+								display: block;
+							}
+						}
+					}
+					.cws_menu_list_wrapper a,
+					a{
+						padding: 10px 0;
+						font-size: 13px;
+					}
+					.sub-menu{
+						width: 100%;
+						top: 0;
+						margin: 0;
+						left: 100%;
+						@include box-shadow(none);
+						padding: 0;
+						div[class*="vc_col-"]{
+							width: 100%;
+						}
+						.cws_column_wrapper{
+							padding: 0;
+							> .wpb_column{
+								margin-left: 0;
+								margin-right: 0;
+							}
+						}
+						li{
+							&.mobile-parent-link{
+								a{
+									padding: 10px 0;
+								}
+							}
+							a{
+								text-transform: uppercase;
+								padding: 9px 0;
+								line-height: 18px;
+								&:hover{
+									background-color: transparent;
+								}
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+	.mobile_secondary_info{
+		width: 100%;
+		position: relative;
+		padding: 20px;
+	}
+}
+
+/*  -------------------
+	Menus media styles
+-------------------  */
+@media 
+	screen and (min-width: 1367px),
+	screen and (min-width: 1200px) and (any-hover: hover),
+	screen and (min-width: 1200px) and (min--moz-device-pixel-ratio:0),
+	screen and (min-width: 1200px) and (-ms-high-contrast: none),
+	screen and (min-width: 1200px) and (-ms-high-contrast: active)
+{
+	nav[class^="menu-"]{
+		pointer-events: none; // cws_desktop_menu func. removes it after load script
+	}
+}
+
+@media screen and (max-width: 1199px){
+	nav[class^="menu-"]{
+		> ul{
+			.menu-item-object-megamenu_item{
+				.sub-menu{
+					.cws_megamenu_item{
+						max-width: 962px;
+					}
+				}
+			}
+		}
+	}
+}
+@media screen and (max-width: 991px){
+	nav[class^="menu-"]{
+		> ul{
+			> .menu-item{
+				> a{
+					padding-right: 3px;
+					padding-left: 3px;
+				}
+			}
+			.menu-item-object-megamenu_item{
+				.sub-menu{
+					.cws_megamenu_item{
+						max-width: 738px;
+					}
+				}
+			}
+		}
+	}
+}

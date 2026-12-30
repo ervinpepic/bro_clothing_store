@@ -1,0 +1,277 @@
+@font-face {
+  font-family: 'flaticon';
+  src:  url('../cwsicons/fonts/shella.eot?fio433');
+  src:  url('../cwsicons/fonts/shella.eot?fio433#iefix') format('embedded-opentype'),
+    url('../cwsicons/fonts/shella.ttf?fio433') format('truetype'),
+    url('../cwsicons/fonts/shella.woff?fio433') format('woff'),
+    url('../cwsicons/fonts/shella.svg?fio433#shella') format('svg');
+  font-weight: normal;
+  font-style: normal;
+}
+
+[class^="flaticon-"], [class*=" flaticon-"] {
+  /* use !important to prevent issues with browser extensions that change fonts */
+  font-family: 'flaticon' !important;
+  speak: none;
+  font-style: normal;
+  font-weight: normal;
+  font-variant: normal;
+  text-transform: none;
+  line-height: 1;
+
+  /* Better Font Rendering =========== */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
+
+.flaticon-35:before { content: "\e902"; }
+.flaticon-33:before { content: "\e900"; }
+.flaticon-34:before { content: "\e901"; }
+.flaticon-014:before { content: "\e9db"; }
+.flaticon-024:before { content: "\e9e4"; }
+.flaticon-034:before { content: "\e9e5"; }
+.flaticon-044:before { content: "\e9e7"; }
+.flaticon-054:before { content: "\e9e8"; }
+.flaticon-064:before { content: "\e9e9"; }
+.flaticon-074:before { content: "\e9ea"; }
+.flaticon-086:before { content: "\e9eb"; }
+.flaticon-096:before { content: "\e9ec"; }
+.flaticon-106:before { content: "\e9ed"; }
+.flaticon-116:before { content: "\e9ee"; }
+.flaticon-126:before { content: "\e9ef"; }
+.flaticon-136:before { content: "\e9f0"; }
+.flaticon-146:before { content: "\e9f1"; }
+.flaticon-156:before { content: "\e9f2"; }
+.flaticon-166:before { content: "\e9f3"; }
+.flaticon-176:before { content: "\e9f4"; }
+.flaticon-186:before { content: "\e9f5"; }
+.flaticon-196:before { content: "\e9f6"; }
+.flaticon-205:before { content: "\e9f7"; }
+.flaticon-216:before { content: "\e9f8"; }
+.flaticon-226:before { content: "\e9f9"; }
+.flaticon-236:before { content: "\e9fa"; }
+.flaticon-246:before { content: "\e9fb"; }
+.flaticon-256:before { content: "\e9fc"; }
+.flaticon-264:before { content: "\e9fd"; }
+.flaticon-274:before { content: "\e9fe"; }
+.flaticon-284:before { content: "\e9ff"; }
+.flaticon-293:before { content: "\ea00"; }
+.flaticon-303:before { content: "\ea01"; }
+.flaticon-313:before { content: "\ea02"; }
+.flaticon-324:before { content: "\ea03"; }
+.flaticon-334:before { content: "\ea04"; }
+.flaticon-344:before { content: "\ea05"; }
+.flaticon-354:before { content: "\ea06"; }
+.flaticon-364:before { content: "\ea07"; }
+.flaticon-374:before { content: "\ea08"; }
+.flaticon-384:before { content: "\ea09"; }
+.flaticon-394:before { content: "\ea0a"; }
+.flaticon-404:before { content: "\ea0b"; }
+.flaticon-414:before { content: "\ea0c"; }
+.flaticon-424:before { content: "\ea0d"; }
+.flaticon-434:before { content: "\ea0e"; }
+.flaticon-444:before { content: "\ea0f"; }
+.flaticon-454:before { content: "\ea10"; }
+.flaticon-464:before { content: "\ea11"; }
+.flaticon-474:before { content: "\ea12"; }
+.flaticon-484:before { content: "\ea13"; }
+.flaticon-494:before { content: "\ea14"; }
+.flaticon-504:before { content: "\ea15"; }
+.flaticon-513:before { content: "\ea16"; }
+.flaticon-523:before { content: "\ea17"; }
+.flaticon-533:before { content: "\ea18"; }
+.flaticon-543:before { content: "\ea19"; }
+.flaticon-553:before { content: "\ea1a"; }
+.flaticon-563:before { content: "\ea1b"; }
+.flaticon-573:before { content: "\ea1c"; }
+.flaticon-584:before { content: "\ea1d"; }
+.flaticon-594:before { content: "\ea1e"; }
+.flaticon-604:before { content: "\ea1f"; }
+.flaticon-614:before { content: "\ea20"; }
+.flaticon-624:before { content: "\ea21"; }
+.flaticon-634:before { content: "\ea22"; }
+.flaticon-644:before { content: "\ea23"; }
+.flaticon-654:before { content: "\ea24"; }
+.flaticon-664:before { content: "\ea25"; }
+.flaticon-674:before { content: "\ea26"; }
+.flaticon-684:before { content: "\ea27"; }
+.flaticon-694:before { content: "\ea28"; }
+.flaticon-704:before { content: "\ea29"; }
+.flaticon-714:before { content: "\ea2a"; }
+.flaticon-724:before { content: "\ea2b"; }
+.flaticon-734:before { content: "\ea2c"; }
+.flaticon-744:before { content: "\ea2d"; }
+.flaticon-754:before { content: "\ea2e"; }
+.flaticon-763:before { content: "\ea2f"; }
+.flaticon-773:before { content: "\ea30"; }
+.flaticon-783:before { content: "\ea31"; }
+.flaticon-793:before { content: "\ea32"; }
+.flaticon-803:before { content: "\ea33"; }
+.flaticon-813:before { content: "\ea34"; }
+.flaticon-823:before { content: "\ea35"; }
+.flaticon-834:before { content: "\ea36"; }
+.flaticon-844:before { content: "\ea37"; }
+.flaticon-854:before { content: "\ea38"; }
+.flaticon-864:before { content: "\ea39"; }
+.flaticon-874:before { content: "\ea3a"; }
+.flaticon-884:before { content: "\ea3b"; }
+.flaticon-894:before { content: "\ea3c"; }
+.flaticon-904:before { content: "\ea3d"; }
+.flaticon-914:before { content: "\ea3e"; }
+.flaticon-924:before { content: "\ea3f"; }
+.flaticon-934:before { content: "\ea40"; }
+.flaticon-944:before { content: "\ea41"; }
+.flaticon-954:before { content: "\ea42"; }
+.flaticon-964:before { content: "\ea43"; }
+.flaticon-974:before { content: "\ea44"; }
+.flaticon-984:before { content: "\ea45"; }
+.flaticon-994:before { content: "\ea46"; }
+.flaticon-1004:before { content: "\ea47"; }
+.flaticon-015:before { content: "\ea48"; }
+.flaticon-025:before { content: "\ea49"; }
+.flaticon-035:before { content: "\ea4a"; }
+.flaticon-045:before { content: "\ea4b"; }
+.flaticon-055:before { content: "\ea4c"; }
+.flaticon-065:before { content: "\ea4d"; }
+.flaticon-075:before { content: "\ea4e"; }
+.flaticon-085:before { content: "\ea4f"; }
+.flaticon-095:before { content: "\ea50"; }
+.flaticon-105:before { content: "\ea51"; }
+.flaticon-115:before { content: "\ea52"; }
+.flaticon-125:before { content: "\ea53"; }
+.flaticon-135:before { content: "\ea54"; }
+.flaticon-145:before { content: "\ea55"; }
+.flaticon-155:before { content: "\ea56"; }
+.flaticon-165:before { content: "\ea57"; }
+.flaticon-175:before { content: "\ea58"; }
+.flaticon-185:before { content: "\ea59"; }
+.flaticon-195:before { content: "\ea5a"; }
+.flaticon-204:before { content: "\ea5b"; }
+.flaticon-215:before { content: "\ea5c"; }
+.flaticon-225:before { content: "\ea5d"; }
+.flaticon-235:before { content: "\ea5e"; }
+.flaticon-245:before { content: "\ea5f"; }
+.flaticon-255:before { content: "\ea60"; }
+.flaticon-265:before { content: "\ea61"; }
+.flaticon-275:before { content: "\ea62"; }
+.flaticon-285:before { content: "\ea63"; }
+.flaticon-294:before { content: "\ea64"; }
+.flaticon-304:before { content: "\ea65"; }
+.flaticon-314:before { content: "\ea66"; }
+.flaticon-325:before { content: "\ea67"; }
+.flaticon-333:before { content: "\ea68"; }
+.flaticon-343:before { content: "\ea69"; }
+.flaticon-353:before { content: "\ea6a"; }
+.flaticon-363:before { content: "\ea6b"; }
+.flaticon-373:before { content: "\ea6c"; }
+.flaticon-383:before { content: "\ea6d"; }
+.flaticon-393:before { content: "\ea6e"; }
+.flaticon-403:before { content: "\ea6f"; }
+.flaticon-413:before { content: "\ea70"; }
+.flaticon-423:before { content: "\ea71"; }
+.flaticon-433:before { content: "\ea72"; }
+.flaticon-443:before { content: "\ea73"; }
+.flaticon-453:before { content: "\ea74"; }
+.flaticon-463:before { content: "\ea75"; }
+.flaticon-473:before { content: "\ea76"; }
+.flaticon-483:before { content: "\ea77"; }
+.flaticon-493:before { content: "\ea78"; }
+.flaticon-503:before { content: "\ea79"; }
+.flaticon-514:before { content: "\ea7a"; }
+.flaticon-524:before { content: "\ea7b"; }
+.flaticon-534:before { content: "\ea7c"; }
+.flaticon-544:before { content: "\ea7d"; }
+.flaticon-554:before { content: "\ea7e"; }
+.flaticon-564:before { content: "\ea7f"; }
+.flaticon-574:before { content: "\ea80"; }
+.flaticon-583:before { content: "\ea81"; }
+.flaticon-593:before { content: "\ea82"; }
+.flaticon-603:before { content: "\ea83"; }
+.flaticon-613:before { content: "\ea84"; }
+.flaticon-623:before { content: "\ea85"; }
+.flaticon-633:before { content: "\ea86"; }
+.flaticon-643:before { content: "\ea87"; }
+.flaticon-653:before { content: "\ea88"; }
+.flaticon-663:before { content: "\ea89"; }
+.flaticon-673:before { content: "\ea8a"; }
+.flaticon-683:before { content: "\ea8b"; }
+.flaticon-693:before { content: "\ea8c"; }
+.flaticon-703:before { content: "\ea8d"; }
+.flaticon-713:before { content: "\ea8e"; }
+.flaticon-723:before { content: "\ea8f"; }
+.flaticon-733:before { content: "\ea90"; }
+.flaticon-743:before { content: "\ea91"; }
+.flaticon-753:before { content: "\ea92"; }
+.flaticon-764:before { content: "\ea93"; }
+.flaticon-774:before { content: "\ea94"; }
+.flaticon-784:before { content: "\ea95"; }
+.flaticon-794:before { content: "\ea96"; }
+.flaticon-804:before { content: "\ea97"; }
+.flaticon-814:before { content: "\ea98"; }
+.flaticon-824:before { content: "\ea99"; }
+.flaticon-833:before { content: "\ea9a"; }
+.flaticon-843:before { content: "\ea9b"; }
+.flaticon-853:before { content: "\ea9c"; }
+.flaticon-863:before { content: "\ea9d"; }
+.flaticon-873:before { content: "\ea9e"; }
+.flaticon-883:before { content: "\ea9f"; }
+.flaticon-893:before { content: "\eaa0"; }
+.flaticon-903:before { content: "\eaa1"; }
+.flaticon-913:before { content: "\eaa2"; }
+.flaticon-923:before { content: "\eaa3"; }
+.flaticon-933:before { content: "\eaa4"; }
+.flaticon-943:before { content: "\eaa5"; }
+.flaticon-953:before { content: "\eaa6"; }
+.flaticon-963:before { content: "\eaa7"; }
+.flaticon-973:before { content: "\eaa8"; }
+.flaticon-983:before { content: "\eaa9"; }
+.flaticon-993:before { content: "\eaaa"; }
+.flaticon-1003:before { content: "\eaab"; }
+.flaticon-016:before { content: "\eaac"; }
+.flaticon-026:before { content: "\eaad"; }
+.flaticon-036:before { content: "\eaae"; }
+.flaticon-046:before { content: "\eaaf"; }
+.flaticon-056:before { content: "\eab0"; }
+.flaticon-066:before { content: "\eab1"; }
+.flaticon-076:before { content: "\eab2"; }
+.flaticon-084:before { content: "\eab3"; }
+.flaticon-094:before { content: "\eab4"; }
+.flaticon-104:before { content: "\eab5"; }
+.flaticon-114:before { content: "\eab6"; }
+.flaticon-124:before { content: "\eab7"; }
+.flaticon-134:before { content: "\eab8"; }
+.flaticon-144:before { content: "\eab9"; }
+.flaticon-154:before { content: "\eaba"; }
+.flaticon-164:before { content: "\eabb"; }
+.flaticon-174:before { content: "\eabc"; }
+.flaticon-184:before { content: "\eabd"; }
+.flaticon-194:before { content: "\eabe"; }
+.flaticon-203:before { content: "\eabf"; }
+.flaticon-214:before { content: "\eac0"; }
+.flaticon-224:before { content: "\eac1"; }
+.flaticon-234:before { content: "\eac2"; }
+.flaticon-244:before { content: "\eac3"; }
+.flaticon-254:before { content: "\eac4"; }
+.flaticon-266:before { content: "\eac5"; }
+.flaticon-276:before { content: "\eac6"; }
+.flaticon-286:before { content: "\eac7"; }
+.flaticon-295:before { content: "\eac8"; }
+.flaticon-305:before { content: "\eac9"; }
+.flaticon-315:before { content: "\eaca"; }
+.flaticon-326:before { content: "\eacb"; }
+.flaticon-327:before { content: "\eacc"; }
+.flaticon-328:before { content: "\eacd"; }
+.flaticon-329:before { content: "\eace"; }
+.flaticon-330:before { content: "\eacf"; }
+.flaticon-331:before { content: "\eada"; }
+.flaticon-332:before { content: "\eadb"; }
+.flaticon-333:before { content: "\eadc"; }
+.flaticon-334:before { content: "\eadd"; }
+.flaticon-335:before { content: "\eade"; }
+.flaticon-336:before { content: "\eadf"; }
+.flaticon-337:before { content: "\eaea"; }
+.flaticon-338:before { content: "\eaeb"; }
+.flaticon-339:before { content: "\eaec"; }
+.flaticon-340:before { content: "\eaed"; }
+.flaticon-341:before { content: "\eaee"; }
+.flaticon-342:before { content: "\eaef"; }

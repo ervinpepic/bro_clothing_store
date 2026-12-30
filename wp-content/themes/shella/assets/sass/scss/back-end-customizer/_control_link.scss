@@ -1,0 +1,19 @@
+.control-wrapper.link{
+	@include flex(row, nowrap, flex-start, center);
+	i{
+		font-size: 20px;
+		display: inline-block;
+		margin-right: 10px;
+		@include transition(color .2s ease);
+	}
+	a{
+		color: #656a6f;
+		text-decoration: none;
+		@include transition(color .2s ease);
+	}
+	&:hover{
+		i, a{
+			color: #0073aa;
+		}
+	}
+}

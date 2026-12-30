@@ -1,0 +1,15 @@
+#login h1 a, .login h1 a {
+	background-image: url(https://broclothing.me/wp-content/uploads/2026/10/cover_bro-scaled-e1790979552309.jpg);
+	background-repeat: no-repeat;
+	padding-bottom: 10px;
+}
+
+body.login div#login form#loginform input#wp-submit {
+    background-color: black;
+    color: orange;
+    border: medium none;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 0 36px 2px;
+    text-shadow: none;
+}

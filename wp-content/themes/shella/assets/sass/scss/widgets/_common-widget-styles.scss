@@ -1,0 +1,141 @@
+/*  ====================
+	Common Widgets styles
+====================  */
+.cws-widget{
+	padding: 30px 0;
+	border-top: 1px solid #e5e5e5;
+	&:first-of-type{
+		padding-top: 0;
+		border-top: 0;
+	}
+	&:last-child{
+		padding-bottom: 40px;
+	}
+	.widget-title{
+		text-transform: uppercase;
+		margin-bottom: 15px;
+		text-align: left;
+		+ ul{
+			> li:first-child{
+				padding-top: 0;
+			}
+		}
+	}
+	ul{
+		&:not(.product-categories):not(.children){
+			li.cat-item{
+				padding: 0;
+				border: 0;
+			}
+		}
+		li{
+			padding: 10px 0;
+			border-bottom: 1px dashed #e5e5e5;
+			&:last-child{
+				border-bottom: 0;
+				padding-bottom: 0;
+			}
+			&:before{
+				display: none !important;
+			}
+			a{
+				font-size: 13px;
+				line-height: 24px;
+			}
+			.count{
+				display: none;
+			}
+			ul.children{
+				display: none;
+				padding: 10px 0 0;
+			}
+			&.active{
+				> .open{
+					&:before{
+						@include transform(rotate(180deg));
+					}
+				}
+			}
+			.open{
+				display: block;
+				cursor: pointer;
+				left: 0; right: 0;
+				top: 0; height: 43px;
+				position: absolute;
+				&:before{
+					content: '\eac8';
+					font-family: 'cwsicon';
+					position: absolute;
+					font-size: 20px;
+					right: 0;
+					top: 13px;
+					margin-top: 0;
+					@include transition(transform .4s ease);
+				}
+			}
+		}
+		&.product-categories{
+			margin-top: -7px;
+			li{
+				padding: 0;
+				border-bottom: none;
+			}
+		}
+	}
+	.textwidget{
+		ul{
+			li{
+				padding: 0 0 0 10px;
+				border-bottom: 0;
+				&:before{
+					display: inline-block;
+				}
+			}
+		}
+	}
+	caption{
+		text-align: left;
+	}
+	ul{
+		.rsswidget{
+			text-decoration: underline;
+		}
+	}
+	.rssSummary + cite{
+		position: relative;
+		display: inline-block;
+		margin-top: 10px;
+		&:before{
+			content: '―';
+			display: inline-block;
+			margin-right: 10px;
+		}
+	}
+	.post-date,
+	.rss-date{
+		font-style: italic;
+		display: block;
+		margin: 7px 0 8px;
+	}
+	p:not(:last-child){
+		margin: 0 0 1.25em;
+	}
+	.comment-author-link{
+		font-style: italic;
+		color: #141414;
+	}
+	.custom-widget-info{
+		@include flex(row, nowrap, flex-start, flex-start);
+		&:not(:last-child){
+			margin-bottom: 20px;
+		}
+		i{
+			font-size: 20px;
+			margin-right: 10px;
+			margin-top: -2px;
+		}
+	}
+	select{
+		margin: 5px 0;
+	}
+}

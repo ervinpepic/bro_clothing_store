@@ -1,0 +1,64 @@
+/*  -------------------
+	Top bar
+-------------------  */
+.top_bar_notice{
+	background-color: #000;
+	color: #fff;
+	text-align: center;
+	font-size: 18px;
+	line-height: 24px;
+	padding: 6px 0 5px;
+	position: relative;
+	z-index: 9;
+	&.custom_notice{
+		background-color: transparent;
+	}
+	.close-btn{
+		display: inline-block;
+		width: 20px;
+		height: 20px;
+		margin-left: 15px;
+		cursor: pointer;
+		vertical-align: middle;
+		position: relative;
+		&:before{
+			position: absolute;
+			content: '\eaa1';
+			font-family: 'cwsicon';
+			font-size: 20px;
+			line-height: 20px;
+			left: 50%;
+			@include transform(translateX(-50%));
+		}
+	}
+}
+.top-bar-box{
+	border-bottom: 1px solid #e5e5e5;
+	.container{
+		position: relative;
+		@include flex(row, nowrap, space-between, center);
+	}
+}
+
+/*  -------------------
+	Top bar media
+-------------------  */
+@media screen and (max-width: 767px){
+	.top_bar_notice{
+		line-height: 24px;
+		position: relative;
+		.container{
+			position: static;
+			padding: 0 50px;
+		}
+		.close-btn{
+			position: absolute;
+			right: 0;
+			top: 0;
+			&:before{
+				padding-top: 1px;
+				font-size: 27px;
+			}
+		}
+	}
+}

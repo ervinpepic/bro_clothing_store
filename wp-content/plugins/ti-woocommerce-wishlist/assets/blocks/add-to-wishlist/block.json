@@ -1,0 +1,27 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "tinvwl/add-to-wishlist",
+	"title": "Add to Wishlist",
+	"category": "woocommerce-product-elements",
+	"description": "Display an add to wishlist button for the product.",
+	"keywords": [
+		"WooCommerce",
+		"wishlist"
+	],
+	"textdomain": "ti-woocommerce-wishlist",
+	"parent": [
+		"woocommerce/all-products",
+		"woocommerce/single-product",
+		"core/post-template",
+		"woocommerce/product-template"
+	],
+	"usesContext": [
+		"postId",
+		"postType"
+	],
+	"supports": {
+		"html": false
+	},
+	"editorScript": "tinvwl-block-editor"
+}

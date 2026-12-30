@@ -1,0 +1,9 @@
+/*  -------------------
+	Site title styles
+-------------------  */
+.page_title{
+	text-align: center;
+	&:not(:last-child):not(:empty){
+		margin-bottom: 45px;
+	}
+}

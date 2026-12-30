@@ -1,0 +1,102 @@
+/*  --------------------
+	Blog grid styles
+--------------------  */
+.blog_grid{
+	width: 100%;
+	.content_inner{
+		margin: 0 -15px;
+		@include flex(row, wrap, flex-start, flex-start);
+		&[data-columns="2"]{
+			.post{
+				width: 50%;
+			}
+		}
+		&[data-columns="3"]{
+			.post{
+				width: 33.3%;
+			}
+		}
+		&[data-columns="4"]{
+			.post{
+				width: 25%;
+			}
+		}
+		.post{
+			padding-left: 15px;
+			padding-right: 15px;
+			padding-bottom: 55px;
+			&.slick-slide{
+				padding-bottom: 0;
+			}
+			.post-inner{
+				.post-image{
+					margin-bottom: 15px;
+				}
+				.toggle-content{
+					position: relative;
+					.hidden{
+						top: 0;
+						left: 0;
+						position: absolute;
+						z-index: 1;
+						width: 100%;
+						padding: 0 0 20px;
+					}
+				}
+				.hidden{
+					.post-content{
+						margin-top: 8px;
+					}
+					.post-title{
+						margin: 0 0 8px;
+					}
+					.blog-readmore-wrap{
+						margin-top: 13px;
+					}
+				}
+			}
+		}
+	}
+}
+
+
+/*  --------------------
+	Blog grid media styles
+--------------------  */
+@media 
+	screen and (min-width: 1367px), /*Disable this styles for iPad Pro 1024-1366*/
+	screen and (min-width: 1200px) and (any-hover: hover), /*Check, is device a desktop (Not working on IE & FireFox)*/
+	screen and (min-width: 1200px) and (min--moz-device-pixel-ratio:0), /*Check, is device a desktop with firefox*/
+	screen and (min-width: 1200px) and (-ms-high-contrast: none), /*Check, is device a desktop with IE 10 or above*/
+	screen and (min-width: 1200px) and (-ms-high-contrast: active) /*Check, is device a desktop with IE 10 or above*/
+{
+	.blog_grid{
+		.content_inner{
+			.post{
+				&:hover{
+					.post-inner{
+						.toggle-content{
+							.hidden{
+								display: block;
+							}
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 767px){
+	.blog_grid{
+		.content_inner{
+			&[data-columns="2"],
+			&[data-columns="3"],
+			&[data-columns="4"]{
+				.post{
+					width: 100%;
+				}
+			}
+		}
+	}
+}

@@ -1,0 +1,229 @@
+/*  --------------------
+	Sidebar styles
+--------------------  */
+body.woocommerce{
+	&.single{
+		.main-content-inner.has_sb{
+			.sidebar{
+				width: 370px !important;
+				@include flex-shrink(0);
+				&.position_right{
+					padding-left: 30px;
+					margin-left: 15px;
+					border-left: 1px solid #e5e5e5;
+				}
+				&.position_left{
+					padding-right: 30px;
+					margin-right: 15px;
+					border-right: 1px solid #e5e5e5;
+				}
+			}
+			.main-content-inner-wrap{
+				max-width: 815px;
+			}
+		}
+	}
+	.main-content-inner.has_sb{
+		.sidebar{
+			width: 300px !important;
+		}
+		.main-content-inner-wrap{
+			max-width: 900px;
+		}
+	}
+}
+.main-content-inner.has_sb{
+	margin: 0 -15px;
+	@include flex(row, wrap, flex-start, flex-start);
+	.sidebar{
+		width: 400px;
+		@include flex-shrink(0);
+		padding: 0 15px;
+		&.sb_300{
+			width: 300px;
+		}
+		&.position_right{
+			@include order(2);
+		}
+		.close_sidebar{
+			display: none;
+			position: absolute;
+			top: 23px;
+			left: 15px;
+			width: 30px;
+			height: 30px;
+			font-size: 20px;
+			&:before{
+				content: '\ea87';
+				font-family: 'cwsicon';
+				position: relative;
+				top: 3px;
+				left: 5px;
+			}
+		}
+	}
+	.main-content-inner-wrap{
+		width: 100%;
+		max-width: 800px;
+		padding: 0 15px;
+		&.sb_300{
+			max-width: 900px;
+		}
+	}
+}
+.empty_custom_sb_title{
+	font-size: 15px;
+	line-height: 21px;
+	margin-top: 30px;
+}
+.sidebar_trigger{
+	display: none;
+	position: fixed;
+	right: -21px;
+	top: 50vh;
+	height: 31px;
+	width: 21px;
+	border-width: 1px 0 1px 1px;
+	border-style: solid;
+	background-color: #fff;
+	@include transition(right .2s linear);
+	z-index: 1;
+	&.active{
+		right: 0;
+	}
+	i{
+		position: absolute;
+		width: 3px;
+		height: 3px;
+		background-color: #141414;
+		display: inline-block;
+		top: 14px;
+		left: 9px;
+		&:before,
+		&:after{
+			content: '';
+			width: inherit;
+			height: inherit;
+			background-color: inherit;
+			position: absolute;
+		}
+		&:before{
+			top: -6px;
+		}
+		&:after{
+			bottom: -6px;
+		}
+	}
+}
+
+/*  --------------------
+	Sidebar media styles
+--------------------  */
+@media screen and (max-width: 1199px){
+	body.woocommerce.show_sidebar.single,
+	body.show_sidebar{
+		.main-content-inner.has_sb{
+			.sidebar{
+				&.position_left{
+					left: 0;
+				}
+				&.position_right{
+					right: 0;
+				}
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 1199px) and (min-width: 768px){
+	body.woocommerce{
+		&.single{
+			.main-content-inner.has_sb{
+				.sidebar{
+					&.position_left{
+						left: -370px;
+					}
+					&.position_right{
+						right: -370px;
+					}
+				}
+			}
+		}
+	}
+	.main-content-inner.has_sb{
+		.sidebar{
+			position: fixed;
+			top: 0;
+			background-color: #fff;
+			z-index: 10;
+			padding: 95px 20px 30px;
+			width: 320px;
+			height: 100vh;
+			@include transition(all .3s ease);
+			overflow: auto;
+			-webkit-overflow-scrolling: touch;
+			&.position_left{
+				left: -320px;
+			}
+			&.position_right{
+				right: -320px;
+			}
+			.close_sidebar{
+				display: inline-block;
+			}
+		}
+		.main-content-inner-wrap{
+			max-width: 100% !important;
+		}
+	}
+	.sidebar_trigger{
+		display: inline-block;
+	}
+}
+
+@media screen and (max-width: 767px){
+	body.woocommerce,
+	body.woocommerce.single{
+		.main-content-inner.has_sb{
+			.sidebar{
+				width: 100% !important;
+				max-width: 360px;
+			}
+			.sidebar.position_left{
+				margin-right: 0;
+				border-right: 0;
+				padding-right: 15px;
+			}
+			.sidebar.position_right{
+				margin-left: 0;
+				border-left: 0;
+				padding-left: 15px;
+			}
+		}
+	}
+
+	.main-content-inner.has_sb{
+		@include flex(column, nowrap, flex-start, center);
+		.sidebar{
+			position: relative;
+			width: 100% !important;
+			max-width: 360px;
+			&:before{
+				content: '';
+				position: absolute;
+				top: 0;
+				left: 50%;
+				@include transform(translateX(-50%));
+				width: 100vw;
+				height: 1px;
+				background-color: #e5e5e5;
+			}
+			padding-top: 45px;
+			margin-top: 45px;
+			width: 100%;
+			&.position_left{
+				@include order(2);
+			}
+		}
+	}
+}

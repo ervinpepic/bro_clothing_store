@@ -1,0 +1,81 @@
+/*  --------------------
+	Newsletter box styles
+--------------------  */
+body{
+	&.show_newsletter{
+		.cws_newsletter_form_wrapper{
+			opacity: 1;
+			visibility: visible;
+			.cws_newsletter_form{
+				pointer-events: auto;
+			}
+		}
+	}
+}
+.cws_newsletter_form_wrapper{
+	display: none;
+	position: fixed;
+	@include inline-flex(center, center);
+	left: 0; right: 0;
+	bottom: 0; top: 0;
+	opacity: 0;
+	visibility: hidden;
+	pointer-events: none;
+	z-index: 11;
+	@include transition(opacity .3s ease);
+	.cws_newsletter_form{
+		width: 510px;
+		background-color: #fff;
+		border: 1px solid #e5e5e5;
+		padding: 30px 60px;
+		position: relative;
+		text-align: center;
+		.close_newsletter{
+			position: absolute;
+			cursor: pointer;
+			right: 15px;
+			top: 15px;
+			&:before{
+				content: '\ea87';
+				font-family: 'cwsicon';
+				font-size: 20px;
+			}
+		}
+		.newsletter_icon{
+			font-size: 30px;
+			&:before{
+				content: '\ea7c';
+				font-family: 'cwsicon';
+			}
+		}
+		h4{
+			margin: 10px 0 15px;
+		}
+		p{
+			margin-bottom: 10px;
+		}
+		.control-row{
+			margin-top: 10px;
+			@include inline-flex(center, center);
+			input{
+				position: relative;
+				top: -1px;
+			}
+			label{
+				cursor: pointer;
+			}
+		}
+	}
+}
+
+/*  --------------------
+	Newsletter box media styles
+--------------------  */
+@media screen and (max-width: 767px){
+	.cws_newsletter_form_wrapper{
+		.cws_newsletter_form{
+			width: calc(100vw - 30px);
+			padding: 30px;
+		}
+	}
+}

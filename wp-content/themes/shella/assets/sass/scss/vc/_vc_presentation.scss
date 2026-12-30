@@ -1,0 +1,150 @@
+/*  --------------------
+	CWS VC Presentation styles
+--------------------  */
+.cws_presentation_module{
+	.presentation_triggers{
+		margin: 0 0 45px;
+		text-align: center;
+		.presentation_trigger{
+			display: inline-block;
+			cursor: pointer;
+			margin: 0 20px;
+			padding: 0;
+			@include transition(color .2s ease);
+			&.active{
+				.images_count{
+					display: inline-block;
+				}
+			}
+			.images_count{
+				position: absolute;
+				left: 50%;
+				top: -29px;
+				color: #fff;
+				background-color: #141414;
+				@include border-radius(50%);
+				height: 24px;
+				width: 24px;
+				line-height: 24px;
+				display: none;
+				@include transform(translateX(-50%));
+			}
+			&:before{
+				display: none;
+			}
+		}
+	}
+	.presentation_content{
+		position: relative;
+		margin: 0 -15px -30px;
+		.presentation_tab{
+			top: 0;
+			left: 0;
+			width: 100%;
+			position: absolute;
+			@include flex(row, wrap, flex-start, flex-start);
+			&.active{
+				z-index: 1;
+				.presentation_single_image{
+					@include transform(scale(1));
+				}
+			}
+			.presentation_single_image{
+				width: calc(20% - 30px);
+				margin: 0 15px 30px;
+				text-align: center;
+				@include transition(transform .25s ease-in-out);
+				@include transform(scale(0));
+				.presentation_image_wrapper{
+					display: block;
+					padding-bottom: 100%;
+					overflow: hidden;
+					position: relative;
+					@include box-shadow(0 5px 15px rgba(0, 0, 0, 0.1));
+					@include transition(transform .3s ease-in-out);
+					img{
+						top: 0px;
+						left: 0px;
+						width: 100%;
+						position: absolute;
+					}
+				}
+				.presentation_link{
+					display: inline-block;
+					margin-top: 15px;
+				}
+			}
+		}
+	}
+}
+
+/*  --------------------
+	CWS VC Presentation media styles
+--------------------  */
+@media 
+	screen and (min-width: 1367px), /*Disable this styles for iPad Pro 1024-1366*/
+	screen and (min-width: 1200px) and (any-hover: hover), /*Check, is device a desktop (Not working on IE & FireFox)*/
+	screen and (min-width: 1200px) and (min--moz-device-pixel-ratio:0), /*Check, is device a desktop with firefox*/
+	screen and (min-width: 1200px) and (-ms-high-contrast: none), /*Check, is device a desktop with IE 10 or above*/
+	screen and (min-width: 1200px) and (-ms-high-contrast: active) /*Check, is device a desktop with IE 10 or above*/
+{
+	.cws_presentation_module{
+		.presentation_content{
+			.presentation_tab{
+				.presentation_single_image{
+					.presentation_image_wrapper{
+						&:hover{
+							@include transform(translateY(-15px));
+						}
+					}
+				}
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 1199px){
+	.cws_presentation_module{
+		padding-bottom: 0px !important;
+		.presentation_content{
+			.presentation_tab{
+				position: relative;
+				display: none;
+				&.active{
+					display: -webkit-box;
+					display: -moz-box;
+					display: -webkit-flex;
+					display: -ms-flexbox;
+					display: flex;
+				}
+				.presentation_single_image{
+					width: calc(25% - 30px);
+				}
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 991px){
+	.cws_presentation_module{
+		.presentation_content{
+			.presentation_tab{
+				.presentation_single_image{
+					width: calc(33% - 30px);
+				}
+			}
+		}
+	}
+}
+
+@media screen and (max-width: 767px){
+	.cws_presentation_module{
+		.presentation_content{
+			.presentation_tab{
+				.presentation_single_image{
+					width: calc(50% - 30px);
+				}
+			}
+		}
+	}
+}

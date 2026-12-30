@@ -1,0 +1,44 @@
+/*  ====================
+	Visual Composer styles
+====================  */
+
+@import '_vc_common';
+
+@import '_vc_layout';
+
+@import '_vc_accordion';
+
+@import '_vc_banner';
+
+@import '_vc_blog';
+
+@import '_vc_divider';
+
+@import '_vc_filter_products';
+
+@import '_vc_icon_list';
+
+@import '_vc_presentation';
+
+@import '_vc_text';
+
+@import '_vc_gallery';
+
+@import '_vc_service';
+
+@import '_vc_image';
+
+@import '_vc_menu_list';
+
+@import '_vc_tips';
+
+
+/*  ====================
+	Front-End editor styles
+====================  */
+.vc_vc_column,
+.vc_vc_column_inner{
+	.cws_column_wrapper{
+		width: 100% !important;
+	}
+}

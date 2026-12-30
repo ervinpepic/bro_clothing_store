@@ -1,0 +1,22 @@
+@import "../common/_mixins";
+
+#customize-theme-controls .control-panel-themes{
+	display: none !important;
+}
+.wp-full-overlay-main{
+	background-color: #fff;
+}
+
+@import "_customizer_defaults";
+
+@import "_multiple_inputs";
+
+@import "_alpha_color";
+
+@import "_attachment_media";
+
+@import "_repeater";
+
+@import "_radio";
+
+@import "_control_link";

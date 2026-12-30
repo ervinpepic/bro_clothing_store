@@ -1,0 +1,77 @@
+/*  --------------------
+	CWS VC Gallery styles
+--------------------  */
+.cws_gallery_wrapper{
+	overflow: hidden;
+	.cws_gallery_images{
+		margin: 0 -5px -10px;
+		@include flex(row, wrap, flex-start, flex-start);
+		&.columns_2{
+			.cws_gallery_image{
+				width: 50%;
+			}
+		}
+		&.columns_3{
+			.cws_gallery_image{
+				width: 33.3%;
+			}
+		}
+		&.columns_4{
+			.cws_gallery_image{
+				width: 25%;
+			}
+		}
+		.cws_gallery_image{
+			display: inline-block;
+			position: relative;
+			padding: 0 5px;
+			margin-bottom: 10px;
+			line-height: 0px;
+			&:hover{
+				.cws_gallery_overlay{
+					opacity: 1;
+				}
+			}
+			img{
+				display: block;
+			}
+			.cws_gallery_overlay{
+				position: absolute;
+				left: 5px; right: 5px;
+				top: 0; bottom: 0;
+				opacity: 0;
+				@include transition(opacity .3s ease-in-out);
+				@include inline-flex(center, center);
+				.text_wrapper{
+					text-align: center;
+					h6{
+						font-style: italic;
+						margin: 0;
+					}
+					h4{
+						margin: 15px 0 0;
+					}
+				}
+			}
+		}
+	}
+}
+
+/*  --------------------
+	CWS VC Gallery media styles
+--------------------  */
+@media screen and (max-width: 767px){
+	.cws_gallery_wrapper{
+		.cws_gallery_images{
+			margin: 0 0 15px;
+			&.columns_2,
+			&.columns_3,
+			&.columns_4{
+				.cws_gallery_image{
+					width: 100%;
+					padding: 0;
+				}
+			}
+		}
+	}
+}

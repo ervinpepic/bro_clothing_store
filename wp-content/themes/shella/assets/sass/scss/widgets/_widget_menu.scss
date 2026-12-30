@@ -1,0 +1,44 @@
+/*  --------------------
+	Menu Widget styles
+--------------------  */
+.cws-widget{
+	.menu{
+		.menu-item{
+			padding: 0;
+			&.active{
+				> .open{
+					&:before{
+						@include transform(rotate(180deg));
+					}
+				}
+			}
+			a{
+				position: relative;
+				display: inline-block;
+				padding: 10px 0;
+				z-index: 1;
+			}
+			.open{
+				display: block;
+				cursor: pointer;
+				left: 0; right: 0;
+				top: 0; height: 43px;
+				position: absolute;
+				&:before{
+					content: '\eac8';
+					font-family: 'cwsicon';
+					position: absolute;
+					font-size: 20px;
+					right: 0;
+					top: 13px;
+					margin-top: 0;
+					@include transition(transform .4s ease);
+				}
+			}
+			.sub-menu{
+				display: none;
+				padding: 0 0 10px 10px;
+			}
+		}
+	}
+}

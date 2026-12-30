@@ -1,0 +1,20 @@
+/*  --------------------
+	Tags Widget styles
+--------------------  */
+.cws-widget{
+	.tagcloud{
+		margin-bottom: -10px;
+		@include flex(row, wrap, normal, normal);
+		a{
+			font-size: 13px !important;
+			padding: 6px 10px;
+			border: 1px solid #e5e5e5;
+			display: inline-block;
+			margin-right: 10px;
+			margin-bottom: 10px;
+			&:last-child{
+				margin-right: 0;
+			}
+		}
+	}
+}

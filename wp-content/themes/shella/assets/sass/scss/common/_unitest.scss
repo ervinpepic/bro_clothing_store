@@ -1,0 +1,46 @@
+/*  --------------------
+	Unitest extra styles
+--------------------  */
+body[data-default="true"]{
+	.page-content{
+		font-size: 16px;
+		line-height: 24px;
+	}
+	.woocommerce.single .content-area .site-main > .type-product,
+	.cws_woo_modal_content .type-product{
+		.summary{
+			.product_title{
+				margin-top: 15px;
+			}
+		}
+	}
+	.cws-widget{
+		ul{
+			&:not(.product-categories){
+				li.cat-item{
+					padding: 10px 0;
+					border-bottom: 1px dashed #e5e5e5;
+					&:last-child{
+						border-bottom: 0;
+					}
+				}
+			}
+		}
+	}
+	.post-content-inner{
+		> ol:not(:first-child){
+			margin-left: 20px;
+		}
+		> ul:not(:first-child){
+			margin-left: 0;
+		}
+	}
+	.menu-box{
+		.container{
+			min-height: 40px;
+		}
+	}
+	.site-header-mobile{
+		margin-bottom: 65px;
+	}
+}

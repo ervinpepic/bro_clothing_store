@@ -1,0 +1,26 @@
+/*  --------------------
+	Woo Search Widget styles
+--------------------  */
+.cws-widget{
+	.woocommerce-product-search{
+		position: relative;
+		button{
+			position: absolute;
+			top: 0;
+			right: 0;
+			font-size: 0px;
+			border: 0;
+			padding: 0;
+			&:before{
+				content: '\ea8b';
+				font-family: 'cwsicon';
+				position: absolute;
+				right: 10px;
+				top: 6px;
+				font-size: 22px;
+				line-height: initial;
+			}
+		}
+
+	}
+}

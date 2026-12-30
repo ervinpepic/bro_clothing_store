@@ -1,0 +1,22 @@
+/*  --------------------
+	Woo cart styles
+--------------------  */
+body{
+	.select2-container{
+		.select2-selection{
+			height: 36px;
+			border-radius: 0;
+			border-color: #e5e5e5;
+			.select2-selection__rendered{
+				line-height: 36px;
+			}
+			.select2-selection__arrow{
+				height: inherit;
+			}
+		}
+	}
+	.select2-dropdown{
+		border-radius: 0;
+		border-color: #e5e5e5;
+	}
+}

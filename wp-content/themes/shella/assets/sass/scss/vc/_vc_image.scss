@@ -1,0 +1,142 @@
+/*  --------------------
+	CWS VC Image styles
+--------------------  */
+.cws_image_module{
+	text-align: center;
+	&.color_overlay{
+		.main_image{
+			background-color: inherit;
+		}
+	}
+	.main_image{
+		display: inline-block;
+		line-height: 0px;
+		&:before{
+			background-repeat: no-repeat;
+		}
+		&:after{
+			content: '';
+			position: absolute;
+			left: 0; right: 0;
+			top: 0; bottom: 0;
+			background-color: inherit;
+			@include transition(background-color .3s linear);
+		}
+	}
+	.h3{
+		display: block;
+		margin: 10px 0 0;
+	}
+	.image_content{
+		margin: 5px 0 7px 0;
+	}
+	.button{
+		margin-top: 10px;
+	}
+}
+
+/*  --------------------
+	CWS VC Image media styles
+--------------------  */
+@media 
+	screen and (min-width: 1367px),
+	screen and (min-width: 1200px) and (any-hover: hover),
+	screen and (min-width: 1200px) and (min--moz-device-pixel-ratio:0),
+	screen and (min-width: 1200px) and (-ms-high-contrast: none),
+	screen and (min-width: 1200px) and (-ms-high-contrast: active)
+{
+	.cws_image_module{
+		.main_image{
+			position: relative;
+			&:before{
+				content: '';
+				position: absolute;
+				left: 0; right: 0;
+				bottom: 0; top: 0;
+				background-position: center center;
+			}
+		}
+		&.background_zoom_in{
+			.main_image{
+				&:before{
+					background-size: auto 100%;
+					@include transition(background-size .3s linear);
+				}
+				&:hover{
+					&:before{
+						background-size: auto calc(100% + 50px;);
+					}
+				}				
+			}
+		}
+		&.background_zoom_out{
+			.main_image{
+				&:before{
+					background-size: calc(100% + 50px);
+					@include transition(background-size .3s linear);
+				}
+				&:hover{
+					&:before{
+						background-size: 100%;
+					}
+				}				
+			}
+		}
+		&.background_shift_up{
+			.main_image{
+				&:before{
+					background-size: auto calc(100% + 40px);
+					background-position: 0px 0px;
+					@include transition(background-position .3s ease-out);
+				}
+				&:hover{
+					&:before{
+						background-position: 0px -40px;
+					}
+				}			
+			}
+		}
+		&.background_shift_right{
+			.main_image{
+				&:before{
+					background-size: calc(100% + 40px);
+					background-position: -40px;
+					@include transition(background-position .3s ease-out);
+				}
+				&:hover{
+					&:before{
+						background-position: 0px;
+					}
+				}				
+			}
+		}
+		&.background_shift_down{
+			.main_image{
+				&:before{
+					background-size: auto calc(100% + 40px);
+					background-position: 0px -40px;
+					@include transition(background-position .3s ease-out);
+				}
+				&:hover{
+					&:before{
+						background-position: 0px 0px;
+					}
+				}				
+			}
+		}
+		&.background_shift_left{
+			.main_image{
+				&:before{
+					background-size: calc(100% + 40px);
+					background-position: 0px;
+					@include transition(background-position .3s ease-out);
+				}
+				&:hover{
+					&:before{
+						background-position: -40px;
+					}
+				}				
+			}
+		}
+	}
+}

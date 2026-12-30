@@ -1,0 +1,54 @@
+/*  --------------------
+	Cart Widget styles
+--------------------  */
+.widget_shopping_cart_content{
+	.woo_items_count,
+	.close_mini_cart{
+		display: none;
+	}
+	.product_list_widget{
+		.mini_cart_item{
+			.cart-item-title{
+				font-size: 13px;
+			}
+			.remove{
+				font-size: 13px;
+				text-decoration: underline;
+				display: inline-block;
+				margin-top: 9px;
+				@include transition(none);
+				&:hover{
+					background-color: transparent;
+				}
+			}
+			> a:not(.remove){
+				padding-right: 20px;
+				font-weight: 400;
+				font-size: 13px;
+			}
+		}
+	}
+	.woocommerce-mini-cart__total{
+		width: 100%;
+		margin: 20px 0 !important;
+		padding-top: 15px !important;
+		border-top: 1px dashed #e5e5e5;
+		@include inline-flex(space-between, flex-end);
+		strong{
+			font-weight: 400;
+			font-size: 15px;
+			text-transform: uppercase;
+		}
+		.amount{
+			font-size: 17px;
+		}
+	}
+	.woocommerce-mini-cart__buttons{
+		@include flex(row, wrap, center, center);
+		margin: 0 -6px;
+		a.button{
+			padding: 0 25px;
+			margin: 0 5px 10px;
+		}
+	}
+}
